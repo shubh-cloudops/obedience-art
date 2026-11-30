@@ -3,13 +3,15 @@ import Base from '../../layouts/Base.astro';
 import PickTile from '../../components/PickTile.astro';
 import { formatDate } from '../../lib/format';
 import { getRankedPicks, MAX_PICKS, RISING_MAX_AGE_DAYS, RISING_MIN_STARS } from '../../lib/picks';
+import { getPosts } from '../../lib/posts';
 const { top, rising } = await getRankedPicks();
+const latestPosts = (await getPosts()).slice(0, 3);
 const checked = [...top, ...rising].reduce((m, p) => (p.data.statsCheckedOn > m ? p.data.statsCheckedOn : m), new Date(0));
 ---
 <Base
   title="Open-Source AI Picks"
-  seoTitle="Open-Source AI Picks: top AI GitHub repos explained"
-  description="The most-starred and the fastest-rising open-source AI projects on GitHub, each covered by two tech outlets: what they do and how to use them."
+  seoTitle="Best Open-Source AI Tools on GitHub, Ranked by Stars"
+  description="The most-starred and fastest-rising open-source AI tools on GitHub, ranked by stars. What each one does and how to install it on Windows 11."
 >
   <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
     <p class="kicker">Open-Source AI Picks</p>
@@ -39,6 +41,18 @@ const checked = [...top, ...rising].reduce((m, p) => (p.data.statsCheckedOn > m 
         <ol class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {rising.map((p, i) => <PickTile pick={p} rank={i + 1} showAge />)}
         </ol>
+      </section>
+    )}
+
+    {latestPosts.length > 0 && (
+      <section class="mt-16" aria-labelledby="from-the-blog">
+        <h2 id="from-the-blog" class="font-display text-2xl font-bold tracking-tight">From the blog</h2>
+        <p class="mt-1 text-sm text-muted">What AI tools actually did when given a goal, checked against the sources.</p>
+        <ul class="mt-4 space-y-2">
+          {latestPosts.map((post) => (
+            <li><a class="text-cyan hover:underline" href={`/posts/${post.id}/`}>{post.data.title}</a></li>
+          ))}
+        </ul>
       </section>
     )}
 
