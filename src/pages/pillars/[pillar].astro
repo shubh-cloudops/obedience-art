@@ -1,17 +1,17 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
-import { getPosts } from '../../lib/posts';
+import { getPosts, getVisiblePillars } from '../../lib/posts';
 import { PILLARS, type PillarKey } from '../../lib/site';
 
 export async function getStaticPaths() {
   const posts = await getPosts();
-  return (Object.keys(PILLARS) as PillarKey[]).map((pillar) => ({
+  return (await getVisiblePillars()).map((pillar) => ({
     params: { pillar },
-    props: { pillar, posts: posts.filter((p) => p.data.pillar === pillar) },
+    props: { pillar, posts: posts.filter((p) => p.data.pillar === pillar), starters: posts.slice(0, 3) },
   }));
 }
-const { pillar, posts } = Astro.props;
+const { pillar, posts, starters } = Astro.props;
 const p = PILLARS[pillar as PillarKey];
 ---
 <Base title={p.label} description={p.blurb}>
@@ -22,7 +22,10 @@ const p = PILLARS[pillar as PillarKey];
     {posts.length ? (
       <div class="mt-10 grid gap-5 md:grid-cols-2">{posts.map((post) => <PostCard post={post} />)}</div>
     ) : (
-      <p class="mt-10 text-muted">The first post in this pillar is on its way.</p>
+      <div class="mt-10">
+        <p class="text-muted">The first post in this series is on its way. Until then, start with these:</p>
+        <div class="mt-6 grid gap-5 md:grid-cols-2">{starters.map((post) => <PostCard post={post} />)}</div>
+      </div>
     )}
   </section>
 </Base>
