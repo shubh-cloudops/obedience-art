@@ -1,12 +1,12 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
-import { getPosts } from '../../lib/posts';
+import { getPosts, getVisiblePillars } from '../../lib/posts';
 import { PILLARS, type PillarKey } from '../../lib/site';
 
 export async function getStaticPaths() {
   const posts = await getPosts();
-  return (Object.keys(PILLARS) as PillarKey[]).map((pillar) => ({
+  return (await getVisiblePillars()).map((pillar) => ({
     params: { pillar },
     props: { pillar, posts: posts.filter((p) => p.data.pillar === pillar), starters: posts.slice(0, 3) },
   }));
@@ -19,11 +19,6 @@ const p = PILLARS[pillar as PillarKey];
     <p class="kicker">Pillar</p>
     <h1 class="mt-3 font-display text-4xl font-bold tracking-tight">{p.label}</h1>
     <p class="mt-4 max-w-2xl text-lg text-muted">{p.blurb}</p>
-    {pillar === 'obedience-test' && (
-      <p class="mt-3 max-w-2xl text-sm text-muted">
-        Looking for a game or a dog-training test? This series is about testing AI models, not pets or players.
-      </p>
-    )}
     {posts.length ? (
       <div class="mt-10 grid gap-5 md:grid-cols-2">{posts.map((post) => <PostCard post={post} />)}</div>
     ) : (

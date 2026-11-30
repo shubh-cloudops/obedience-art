@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
-import { getPosts } from '../lib/posts';
+import { getPosts, getVisiblePillars } from '../lib/posts';
 import { PILLARS } from '../lib/site';
 import TrackerCard from '../components/TrackerCard.astro';
 import { getTrackers } from '../lib/events';
@@ -9,6 +9,7 @@ import Ambassador from '../components/Ambassador.astro';
 import { AMBASSADOR, type PillarKey } from '../lib/site';
 import Newsletter from '../components/Newsletter.astro';
 const posts = await getPosts();
+const visiblePillars = await getVisiblePillars();
 const trackers = (await getTrackers()).filter((t) => t.data.status === 'ongoing');
 const [lead, ...rest] = posts;
 // Homepage rows, one per series, newest series first (like a magazine's sections).
@@ -79,7 +80,7 @@ const rows = (Object.keys(PILLARS) as PillarKey[])
   <section class="mx-auto max-w-6xl px-4 py-8 sm:px-6">
     <h2 class="font-display text-3xl font-semibold tracking-tight">Our series</h2>
     <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-      {Object.entries(PILLARS).map(([k, p], i) => (
+      {visiblePillars.map((k) => [k, PILLARS[k]] as const).map(([k, p], i) => (
         <a href={`/pillars/${k}/`} class="card flex flex-col p-5">
           <span class="font-mono text-xs text-muted">0{i + 1}{['obedience-test', 'build-log'].includes(k) && <span class="ml-2 text-cyan">NEW</span>}</span>
           <span class="mt-2 font-display font-semibold">{p.label}</span>
