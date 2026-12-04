@@ -4,8 +4,8 @@ tagline: 722 maths papers written by an unreleased OpenAI model, published as ra
   computer-checked proofs.
 category: research
 license: Apache-2.0
-stars: 18760
-statsCheckedOn: 2026-12-03
+stars: 18793
+statsCheckedOn: 2026-12-04
 createdOn: 2026-10-06
 addedOn: 2026-11-24
 whatItDoes: >-
@@ -81,3 +81,5 @@ starHistory:
     stars: 18717
   - date: 2026-12-03
     stars: 18760
+  - date: 2026-12-04
+    stars: 18793
