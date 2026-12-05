@@ -1,0 +1,165 @@
+---
+title: "Claim Check: did AI just break encryption? What the NSA warning actually says"
+seoTitle: "Did AI Break Encryption? What the NSA Warning Says"
+ogTitle: "The NSA cited AI 'discoveries'. Then it said they are no 'immediate and widespread threat'"
+description: "Did AI break encryption? The NSA's 2 December warning cites discoveries by AI companies, but US agencies and Anthropic say today's encryption is not broken."
+pubDate: 2026-12-04
+pillar: claim-check
+verdict: overstated
+coverOrgs: [nsa, anthropic, cloudflare]
+cover: ../../assets/covers/nsa-encryption-warning-ai-discoveries.jpg
+coverAlt: "Logos of NSA, Anthropic and Cloudflare, the organisations in this story."
+coverLine: "An urgent upgrade call, with no break shown"
+tags: [claim-check, encryption, cryptography, post-quantum, nsa, cisa, anthropic, cloudflare]
+factCheckedOn: 2026-12-04
+sources:
+  - title: "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems"
+    url: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+    publisher: National Security Agency
+    kind: primary
+  - title: "Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities"
+    url: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/
+    publisher: National Security Agency
+    kind: primary
+  - title: "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (PDF)"
+    url: https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf
+    publisher: The White House
+    kind: primary
+  - title: "Joint statement on transition to post-quantum cryptography"
+    url: https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+    publisher: Anthropic
+    kind: primary
+  - title: "Initial Assessment of Anthropic's Findings on Lattice Cryptography"
+    url: https://cirg.org/statements/1/
+    publisher: Cryptography Incident Review Group
+    kind: independent
+  - title: "Post-quantum cryptography is still safe"
+    url: https://blog.cloudflare.com/pq-is-still-safe
+    publisher: Cloudflare
+    kind: independent
+  - title: "NSA pushes post-quantum cryptography, but quantum computers not the cause"
+    url: https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095
+    publisher: The Register
+    kind: news
+  - title: "Phew! AI hasn't broken encryption and thrown the world into chaos"
+    url: https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561
+    publisher: The Register
+    kind: news
+  - title: "NSA urges 'immediate' shift to post-quantum encryption for National Security Systems"
+    url: https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/
+    publisher: Breaking Defense
+    kind: news
+  - title: "NSA Urges Immediate Encryption Upgrades Following 'Discoveries' by AI Companies"
+    url: https://gizmodo.com/nsa-urges-immediate-encryption-upgrades-following-discoveries-by-ai-companies-2000848325
+    publisher: Gizmodo
+    kind: news
+  - title: "Anthropic Cryptography Bombshell Revealed to Be 'Nothingburger' in a Good Way"
+    url: https://gizmodo.com/anthropic-cryptography-bombshell-revealed-to-be-nothingburger-in-a-good-way-2000847201
+    publisher: Gizmodo
+    kind: news
+  - title: "Decoding the NSA's Cryptic Cryptography Press Release"
+    url: https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption
+    publisher: The Intercept
+    kind: news
+  - title: "Did Claude Just Find a Weakness in Quantum-Safe Encryption?"
+    url: https://www.theneuron.ai/news/claude-quantum-safe-encryption-breakthrough/
+    publisher: The Neuron
+    kind: news
+claims:
+  - text: "The NSA told the owners of US National Security Systems to speed up their move to post-quantum encryption, citing discoveries disclosed by AI companies."
+    verdict: "true"
+    check: checked
+    note: "The release is dated 2 December 2026 and addresses 'owners, operators, and vendors' of National Security Systems. It cites the AI companies' disclosures 'alongside the existing concerns about quantum computing'. The Intercept says the release came out 'on Tuesday'; the NSA page, The Register, Breaking Defense and Gizmodo all give Wednesday 2 December. The linked advisory PDF is filed under 1 December."
+    sources:
+      - https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+      - https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095
+      - https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/
+      - https://gizmodo.com/nsa-urges-immediate-encryption-upgrades-following-discoveries-by-ai-companies-2000848325
+  - text: "AI companies have told the US government about discoveries that affect some encryption in use today."
+    verdict: "true"
+    check: checked
+    note: "Both the NSA release and the joint statement say so. Neither names a company, an algorithm or what was found."
+    sources:
+      - https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+      - https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/
+      - https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/
+  - text: "US agencies say AI has broken the encryption that protects the internet today."
+    verdict: "false"
+    check: checked
+    note: "The joint statement from the Office of the National Cyber Director, the NSA and CISA says: 'recent SI advances do not present an immediate and widespread threat to that cryptography.' The NSA release does not say any algorithm has been broken."
+    sources:
+      - https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/
+      - https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf
+      - https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095
+      - https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/
+  - text: "Nine tech companies, including Anthropic, OpenAI, Google, Microsoft and Apple, publicly backed the government's call to upgrade."
+    verdict: "true"
+    check: checked
+    note: "The statement on Anthropic's site lists Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle. It does not mention RSA or elliptic-curve encryption. The Intercept names Cloudflare, Microsoft, OpenAI and Anthropic among the signers."
+    sources:
+      - https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+      - https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption
+  - text: "Anthropic's AI found a way to break the new 'quantum-safe' encryption standards."
+    verdict: overstated
+    check: checked
+    note: "Anthropic's four theoretical papers (30 November) describe a quantum algorithm that is faster than known methods only for very large key sizes. Anthropic: 'For real-world key sizes, the method is still dramatically slower than the methods that already exist.' The review group CIRG calls the attack's scale 'galactic' and says it 'falls far short of compromising the current NIST standards', but also that 'it is reasonable to expect that the attack will be improved'. Cloudflare says a straightforward version would need at least billions of logical qubits."
+    sources:
+      - https://cirg.org/statements/1/
+      - https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561
+      - https://blog.cloudflare.com/pq-is-still-safe
+      - https://www.theneuron.ai/news/claude-quantum-safe-encryption-breakthrough/
+  - text: "The 'discoveries' behind the NSA warning are Anthropic's lattice papers."
+    verdict: unverified
+    check: checked
+    note: "No government statement names a company. Gizmodo says the agency 'didn't say which companies made the discoveries or which algorithms they affect'. The Intercept calls Anthropic's papers 'as far as we know unrelated'."
+    sources:
+      - https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+      - https://gizmodo.com/nsa-urges-immediate-encryption-upgrades-following-discoveries-by-ai-companies-2000848325
+      - https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption
+---
+
+**The claim:** AI has broken the encryption that keeps the internet safe, and the NSA has just admitted it.
+
+**Verdict: Overstated.** On 2 December the US National Security Agency did tell the operators of its most sensitive systems to upgrade their encryption "immediately", and it did point to discoveries disclosed by AI companies. On the same day, it co-signed a statement saying those advances "do not present an immediate and widespread threat". Nobody has said what was found, or by whom.
+
+## What the NSA said
+
+[The NSA's press release](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) is aimed at the "owners, operators, and vendors" of National Security Systems, the US government's military and classified networks. It tells them to "immediately accelerate" their move to post-quantum cryptography. That is a newer family of encryption designed to survive future quantum computers, which could break much of today's encryption if anyone manages to build a big enough one.
+
+The new part is one sentence: "Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use." The government's statements write "SI" where you would expect "AI"; [The Register](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095) swaps in "[A]I" when quoting them.
+
+The release names no company. It names no algorithm. It does not say anything has been broken.
+
+## What the same agencies said later that day
+
+A [joint statement from the White House Office of the National Cyber Director, the NSA and CISA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/), the US cyber-defence agency, repeats that AI companies "have disclosed discoveries that impact the security of some cryptography currently in use". Then it adds the line most headlines skipped: "Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography."
+
+<div data-art="surprised" data-art-say="Same agencies, same day, very different tone.">
+
+So the honest reading is narrow. Something real was disclosed. The agencies think it is serious enough to hurry an upgrade they already wanted. They also say it is not a present danger to the encryption people use every day.
+
+</div>
+
+Nine companies, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle, put out [a statement backing the call](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography). It urges a move to the official post-quantum standards "as soon as possible". It does not mention RSA or elliptic-curve encryption, the two systems most of the internet runs on today.
+
+## How it was reported
+
+The gaps filled up fast. [Gizmodo](https://gizmodo.com/nsa-urges-immediate-encryption-upgrades-following-discoveries-by-ai-companies-2000848325) quoted security experts on X wondering whether "currently in use" meant RSA, and noted that the advisory "doesn't claim any of them have been broken". [The Intercept](https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption) called the release opaque enough to have "sparked a panic". [Breaking Defense](https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/) was plainer: the NSA "didn't say in its statement what, exactly prompted the new urgency."
+
+The warning landed on ground already primed. A week earlier, computer scientist Scott Aaronson had written that AI labs were sitting on cryptography "bombshells", a rumour [we checked at the time](/posts/aaronson-ai-labs-rsa-encryption-rumour/).
+
+## The one discovery we can actually read
+
+On 30 November, two days before the NSA spoke, Anthropic published four theoretical papers on lattice cryptography, the maths behind the new quantum-safe standards. It said unreleased Claude models helped produce them. The headline result is a quantum method for attacking some of those standards that, [The Register reports](https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561), is faster than earlier methods only for very large key sizes. Anthropic's own words: "For real-world key sizes, the method is still dramatically slower than the methods that already exist."
+
+Independent reviewers agree. The [Cryptography Incident Review Group](https://cirg.org/statements/1/), which says Anthropic shared the results with several of its members on 16 November, finds that the attack's scale "is galactic" and "falls far short of compromising the current NIST standards". [Cloudflare's engineers](https://blog.cloudflare.com/pq-is-still-safe) estimate a straightforward version would need at least billions of logical qubits, the error-corrected building blocks of a quantum computer.
+
+Is this what the NSA meant? Nobody has said. The Intercept describes Anthropic's papers as, "as far as we know", unrelated.
+
+## Why it matters
+
+There are two easy mistakes here, and they point in opposite directions. One is "AI broke encryption". No source says that, and the agencies say the opposite. The other is "it's nothing". The review group expects the attack "will be improved in the near future", and the joint statement says AI models have already solved "some of the most complex and previously unsolved problems in the field of mathematics". We saw a case of that with [the AI-assisted Riemann hypothesis proof](/posts/riemann-hypothesis-claude-proof-lean-check/).
+
+AI does what it is pointed at. Point it at the maths under a lock and it may find a weakness, and a vague press release then does the rest. The fix being asked for is boring and already standardised: move to the newer encryption. The question "has AI broken encryption?" still has the same answer. Nobody has shown it.
+
+We are following what happens next in [our tracker of AI cryptography discoveries](/tracker/ai-cryptography-discoveries/).
