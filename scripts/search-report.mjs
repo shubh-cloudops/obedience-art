@@ -73,8 +73,10 @@ async function query(from, to, dimensions = [], rowLimit = 25) {
 
 const [total] = await query(start, end);
 const [prev] = await query(prevStart, prevEnd);
-const queries = await query(start, end, ['query'], 250);
-const pages = await query(start, end, ['page'], 25);
+// The API returns rows in no useful order, so sort by impressions (most searched first).
+const byImpressions = (rows) => rows.sort((x, y) => y.impressions - x.impressions || y.clicks - x.clicks);
+const queries = byImpressions(await query(start, end, ['query'], 250));
+const pages = byImpressions(await query(start, end, ['page'], 250)).slice(0, 25);
 
 // 3. Markdown.
 const n = (x) => Math.round(x ?? 0).toLocaleString('en-GB');
@@ -88,7 +90,8 @@ const table = (rows, label, fmt = (k) => k) =>
     ? `| ${label} | Clicks | Impressions | CTR | Avg position |\n|---|---:|---:|---:|---:|\n` +
       rows.map((r) => `| ${fmt(r.keys[0])} | ${n(r.clicks)} | ${n(r.impressions)} | ${pct(r.ctr)} | ${pos(r.position)} |`).join('\n')
     : '_No data yet._';
-const shortUrl = (u) => u.replace(/^https?:\/\/obedienceart\.com/, '') || '/';
+// Keep a visible marker on http:// rows so a duplicate http/https home page stands out.
+const shortUrl = (u) => (u.startsWith('http://') ? 'http:// ' : '') + (u.replace(/^https?:\/\/obedienceart\.com/, '') || '/');
 const striking = queries.filter((r) => r.position >= 8 && r.position <= 20).sort((a, b) => b.impressions - a.impressions).slice(0, 15);
 
 const md = `## Search: ${day(start)} to ${day(end)} (${days} days)
