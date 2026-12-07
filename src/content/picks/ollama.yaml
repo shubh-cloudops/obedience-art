@@ -3,8 +3,8 @@ repo: ollama/ollama
 tagline: Download and chat with open AI models on your own PC with one command, no cloud account needed.
 category: run-models
 license: MIT
-stars: 189312
-statsCheckedOn: 2026-12-06
+stars: 189449
+statsCheckedOn: 2026-12-07
 createdOn: 2023-06-26
 addedOn: 2026-11-06
 whatItDoes: >-
@@ -99,3 +99,5 @@ starHistory:
     stars: 189181
   - date: 2026-12-06
     stars: 189312
+  - date: 2026-12-07
+    stars: 189449
