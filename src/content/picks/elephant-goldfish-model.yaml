@@ -4,8 +4,8 @@ tagline: Google's free add-on that makes your AI coding helper write a design fi
   pick it apart.
 category: coding
 license: Apache-2.0
-stars: 26341
-statsCheckedOn: 2026-12-09
+stars: 26544
+statsCheckedOn: 2026-12-10
 createdOn: 2026-09-13
 addedOn: 2026-11-08
 whatItDoes: >-
@@ -110,3 +110,5 @@ starHistory:
     stars: 26091
   - date: 2026-12-09
     stars: 26341
+  - date: 2026-12-10
+    stars: 26544
