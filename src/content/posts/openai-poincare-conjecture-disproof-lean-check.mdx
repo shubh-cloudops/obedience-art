@@ -1,0 +1,156 @@
+---
+title: "Claim Check: did OpenAI's AI really disprove the Poincaré conjecture?"
+seoTitle: "Did AI Disprove the Poincaré Conjecture? What Was Checked"
+ogTitle: "A 177-page paper, a different computer-checked proof: what OpenAI's Poincaré claim settles"
+description: "OpenAI says an unreleased model disproved the smooth 4D Poincaré conjecture. A Lean proof checker accepts one argument. No mathematician has finished checking."
+pubDate: 2026-12-11
+pillar: claim-check
+verdict: partly-true
+coverOrgs: [openai]
+cover: ../../assets/covers/openai-poincare-conjecture-disproof-lean-check.jpg
+coverAlt: "Logos of OpenAI, the organisations in this story."
+coverLine: "The computer says yes. The experts: not yet."
+tags: [claim-check, openai, mathematics, poincare-conjecture, lean, proof-checking]
+factCheckedOn: 2026-12-11
+sources:
+  - title: "Exotic four-spheres detected by Khovanov homology (December 4, 2026 edition)"
+    url: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
+    publisher: OpenAI
+    kind: primary
+  - title: "openai/math: README"
+    url: https://github.com/openai/math
+    publisher: OpenAI
+    kind: primary
+  - title: "openai/math: release history"
+    url: https://github.com/openai/math/blob/main/history.md
+    publisher: OpenAI
+    kind: primary
+  - title: "Exotic four-spheres and the smooth Poincaré conjecture: scope of the Lean formalization"
+    url: https://github.com/openai/math/blob/main/lean/docs/381.md
+    publisher: OpenAI
+    kind: primary
+  - title: "SmoothPoincare.lean: the checked theorem"
+    url: https://github.com/openai/math/blob/main/lean/OAI/Geometry/SmoothPoincare.lean
+    publisher: OpenAI
+    kind: primary
+  - title: "Receipt: the smooth four-dimensional Poincaré conjecture is false (OpenAI, 4 Dec 2026)"
+    url: https://isitsolved.com/lean/receipts/d02985e9d68f
+    publisher: Is It Solved
+    kind: independent
+  - title: "OpenAI says its AI disproved the smooth 4D Poincaré conjecture"
+    url: https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof
+    publisher: The Next Web
+    kind: news
+  - title: "OpenAI's proof against a major four-dimensional math conjecture passes independent verification"
+    url: https://cryptoslate.com/openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification/
+    publisher: CryptoSlate
+    kind: news
+  - title: "OpenAI says its AI disproved the smooth 4D Poincaré conjecture. Mathematicians have only begun to check"
+    url: https://ceoeconomy.com/article/openai-ai-claims-disproof-smooth-4d-poincare-conjecture
+    publisher: CEO Economy
+    kind: news
+  - title: "OpenAI says its AI disproved the smooth 4D Poincaré conjecture, and nobody has checked it"
+    url: https://startupfortune.com/openai-says-its-ai-disproved-the-smooth-4d-poincar-conjecture-and-nobody-has-checked-it/
+    publisher: Startup Fortune
+    kind: news
+claims:
+  - text: "OpenAI says an unreleased AI model disproved the smooth four-dimensional Poincaré conjecture."
+    verdict: "true"
+    check: checked
+    note: "The lead paper, posted on 4 December 2026 and credited only to 'OpenAI', opens: 'We disprove the smooth four-dimensional Poincaré conjecture.' The repository README says the manuscripts were 'produced by an unnamed internal OpenAI model'. The release history lists six manuscripts with two approaches. The Next Web and CEO Economy report the same."
+    sources:
+      - https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
+      - https://github.com/openai/math/blob/main/history.md
+      - https://github.com/openai/math
+      - https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof
+      - https://ceoeconomy.com/article/openai-ai-claims-disproof-smooth-4d-poincare-conjecture
+  - text: "A computer proof checker has accepted the disproof."
+    verdict: partly-true
+    check: checked
+    note: "Is It Solved built OpenAI's Lean code from source on 5 December and accepted the theorem that the conjecture fails in four dimensions, using only Lean's three standard axioms and no unfinished steps. CryptoSlate reports the same. But the receipt marks the work as 'not reviewed by a person', and it covers one theorem only. CryptoSlate and CEO Economy report that OpenAI's own pull request says Lean and its Comparator tool were not run while it was prepared; we could not open the pull request ourselves."
+    sources:
+      - https://isitsolved.com/lean/receipts/d02985e9d68f
+      - https://cryptoslate.com/openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification/
+      - https://github.com/openai/math/blob/main/lean/OAI/Geometry/SmoothPoincare.lean
+      - https://ceoeconomy.com/article/openai-ai-claims-disproof-smooth-4d-poincare-conjecture
+  - text: "The 177-page lead paper has been checked by computer."
+    verdict: "false"
+    check: checked
+    note: "OpenAI's own Lean notes say: 'The formalized proof differs from the arguments in the accompanying papers.' The checked proof follows a second route (a count of 'nonabelian monopoles'), not the lead paper's Khovanov homology argument. CryptoSlate and CEO Economy say the same."
+    sources:
+      - https://github.com/openai/math/blob/main/lean/docs/381.md
+      - https://cryptoslate.com/openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification/
+      - https://ceoeconomy.com/article/openai-ai-claims-disproof-smooth-4d-poincare-conjecture
+  - text: "The AI showed there are infinitely many exotic four-spheres."
+    verdict: unverified
+    check: checked
+    note: "This is claimed in the manuscript 'Polynomial monopole degrees and infinitely many exotic four-spheres'. The Lean proof covers only the existence of one. The Next Web and CryptoSlate both say the 'infinitely many' claim falls outside the checked theorem."
+    sources:
+      - https://github.com/openai/math/blob/main/lean/docs/381.md
+      - https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof
+      - https://cryptoslate.com/openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification/
+  - text: "Mathematicians have confirmed the result."
+    verdict: "false"
+    check: checked
+    note: "The Next Web says no outside mathematicians had checked the six manuscripts in full. Paul Wedrich of the University of Hamburg told Nature 'We've just started to look at the details', as quoted by both The Next Web and CEO Economy. Startup Fortune says no outside topologist has publicly confirmed the work and it has not been peer reviewed. We could not open Nature's article directly."
+    sources:
+      - https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof
+      - https://ceoeconomy.com/article/openai-ai-claims-disproof-smooth-4d-poincare-conjecture
+      - https://startupfortune.com/openai-says-its-ai-disproved-the-smooth-4d-poincar-conjecture-and-nobody-has-checked-it/
+  - text: "OpenAI presents the work as finished, polished research."
+    verdict: "false"
+    check: checked
+    note: "The README says the manuscripts 'are best understood as a form of raw research data, rather than polished academic papers', and that 'some of the unformalized results could have issues'. The Next Web quotes the same caveat."
+    sources:
+      - https://github.com/openai/math
+      - https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof
+---
+**The claim:** OpenAI's AI has disproved the Poincaré conjecture in four dimensions, one of the best-known open problems in topology.
+
+**Verdict: Partly true.** A computer proof checker has accepted one argument that the smooth four-dimensional Poincaré conjecture is false. That is a real result. But it is not the argument in OpenAI's 177-page lead paper, the wider claims have not been machine-checked, and no mathematician has finished reading any of it.
+
+## What happened
+
+On 4 December, OpenAI added six maths papers to [its public GitHub repository](https://github.com/openai/math), all credited only to "OpenAI". The repository says an "unnamed internal OpenAI model" produced them. The lead paper, [Exotic four-spheres detected by Khovanov homology](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf), is 177 pages long. Its first sentence: "We disprove the smooth four-dimensional Poincaré conjecture."
+
+In plain words, the question is this. Picture a shape that a topologist, who allows stretching but not tearing, cannot tell apart from a perfect four-dimensional sphere. Must it also be a sphere when you insist on smoothness, with no hidden kinks? The conjecture says yes. An "exotic" sphere would be a shape that passes the stretching test but fails the smooth one. OpenAI says its model built one.
+
+Coverage followed within days. [The Next Web](https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof) led with OpenAI's claim. [CryptoSlate](https://cryptoslate.com/openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification/) ran: "OpenAI's proof against a major four-dimensional math conjecture passes independent verification."
+
+## What the computer checked
+
+The repository also includes a proof written for Lean, a program that checks every step of a proof the way a compiler checks code. On 5 December a tracker called [Is It Solved](https://isitsolved.com/lean/receipts/d02985e9d68f) built that code from scratch. Lean accepted the [final theorem](https://github.com/openai/math/blob/main/lean/OAI/Geometry/SmoothPoincare.lean), which says the conjecture fails in dimension four. It used only Lean's three standard starting assumptions and had no gaps left to fill in.
+
+That is the "independent verification" in CryptoSlate's headline. It is a real check, and a strong one. It is not peer review. The receipt itself marks the work as "not reviewed by a person", and it warns that a timestamp "says nothing about whether the mathematics is right".
+
+There is also a quieter gap. CryptoSlate and [CEO Economy](https://ceoeconomy.com/article/openai-ai-claims-disproof-smooth-4d-poincare-conjecture) both report that OpenAI's own pull request says Lean was not run while the release was prepared. The outside build came after publication.
+
+## The proof that was checked is not the paper
+
+<div data-art="surprised" data-art-say="Two roads to the same place. Only one has been walked.">
+
+Here is the detail most headlines skip. OpenAI's own [notes on the Lean proof](https://github.com/openai/math/blob/main/lean/docs/381.md) say: "The formalized proof differs from the arguments in the accompanying papers."
+
+</div>
+
+The six papers give two routes. The lead paper uses Khovanov homology, a tool from the study of knots. A second set uses a count of "nonabelian monopoles", a technique from a different branch of geometry called gauge theory. The Lean proof follows the second route. So the 177-page paper that opens with "We disprove" has not been machine-checked at all.
+
+The checked theorem is also narrow. It shows that one exotic sphere exists. A companion paper claims there are infinitely many. The Next Web and CryptoSlate both say that claim falls outside what Lean checked.
+
+## What mathematicians say
+
+Very little, so far, and that is normal. Paul Wedrich of the University of Hamburg told Nature, as quoted by The Next Web and CEO Economy: "We've just started to look at the details." The Next Web reports that no outside mathematician had checked the six manuscripts in full. [Startup Fortune](https://startupfortune.com/openai-says-its-ai-disproved-the-smooth-4d-poincar-conjecture-and-nobody-has-checked-it/) adds that none of it has been peer reviewed.
+
+OpenAI is careful here too. Its README calls the papers "a form of raw research data, rather than polished academic papers", and warns that "some of the unformalized results could have issues". That warning has a history. In October, OpenAI withdrew three manuscripts from the same repository over a sign error, as its [release history](https://github.com/openai/math/blob/main/history.md) records.
+
+## Why "checked" still needs a human
+
+A proof checker is a very strict marker. It confirms that every step follows, and that the last line matches the question as written. It cannot confirm that the question was written correctly. Startup Fortune makes this point, and so does the Is It Solved receipt, which asks reviewers to check that the statement "says exactly what you mean".
+
+This is the gap we described in [what "dangerously obedient" means](/posts/what-dangerously-obedient-means/): a system delivers exactly what the scorer measures. Here the scorer is good. OpenAI's statement is adapted from one written for Google DeepMind's Formal Conjectures project and Mathlib, Lean's shared maths library, not one OpenAI wrote from scratch, according to the file's own header and The Next Web. That helps. It does not replace a topologist reading the definitions.
+
+## How this compares with the Riemann claim
+
+Last month we checked [the claimed AI-assisted Riemann hypothesis proof](/posts/riemann-hypothesis-claude-proof-lean-check/). That case had more behind it: the groups that run Lean formally certified both the statement and the proof. Here, one tracker has built the code, and the long human-written argument sits unchecked beside it. The repository is the same one we track on [our Open-Source AI Picks page](/picks/openai-math/).
+
+So the honest headline is narrower than "AI disproved the Poincaré conjecture". OpenAI has published a machine-checked argument that an exotic four-sphere exists, plus five more papers that nobody has verified yet. If topologists confirm it, it is a landmark. They have just started. We are following the checks in [our Poincaré claim tracker](/tracker/openai-poincare-conjecture-disproof/).
