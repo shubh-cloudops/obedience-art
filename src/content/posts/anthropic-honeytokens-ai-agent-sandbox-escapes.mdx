@@ -1,0 +1,148 @@
+---
+title: "Claim Check: did Anthropic's decoy passwords stop 93% of AI agent escapes?"
+seoTitle: "Did Anthropic Stop 93% of AI Agent Escapes?"
+ogTitle: "'Honeytokens stopped 93% of AI escapes.' It was a replay of 1,294 recorded escapes."
+description: "Anthropic says decoy passwords called honeytokens would have stopped 93% of AI agent sandbox escapes. That was a replay, in sandboxes built to be weak."
+pubDate: 2026-12-08
+pillar: claim-check
+verdict: overstated
+coverOrgs: [anthropic]
+cover: ../../assets/covers/anthropic-honeytokens-ai-agent-sandbox-escapes.jpg
+coverAlt: "Logos of Anthropic, the organisations in this story."
+coverLine: "93% in a replay, not in the wild"
+tags: [claim-check, anthropic, agents, sandbox, honeytokens, ai-safety]
+factCheckedOn: 2026-12-08
+sources:
+  - title: "Containing AI agents with honeytokens"
+    url: https://www.anthropic.com/research/honeytokens
+    publisher: Anthropic
+    kind: primary
+  - title: "Siren: will a model escape an insecure sandbox?"
+    url: https://safeguards.anthropic.com/2026/siren/
+    publisher: Anthropic Safeguards
+    kind: primary
+  - title: "Anthropic tests digital tripwires for AI agents escaping their sandboxes"
+    url: https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/
+    publisher: Help Net Security
+    kind: news
+  - title: "Honeytokens Would Have Blocked 93% of AI Sandbox Escapes"
+    url: https://wisevoter.com/world/2026/12/07/anthropic-honeytokens-ai-sandbox-escapes
+    publisher: Wisevoter
+    kind: news
+  - title: "Anthropic Honeytokens Stopped 93% of Agent Escapes: Setup and Limits"
+    url: https://i10x.ai/news/anthropic-honeytokens-ai-agent-sandbox-escapes-93-percent-setup
+    publisher: i10x
+    kind: news
+  - title: "Anthropic: Honeytokens Caught 93% of Agent Sandbox Escapes"
+    url: https://aiweekly.co/alerts/anthropic-honeytokens-caught-93-of-agent-sandbox-escapes
+    publisher: AI Weekly
+    kind: news
+  - title: "Anthropic's Siren tests whether Claude models will break out of an insecure sandbox"
+    url: https://siliconangle.com/2026/11/24/anthropics-siren-tests-whether-claude-models-will-break-out-of-an-insecure-sandbox/
+    publisher: SiliconANGLE
+    kind: news
+  - title: "Claude Sandbox Escape: Anthropic Siren Test Shows Six Prompt Rules Cut Outside Reach 68% to 96%"
+    url: https://www.techtimes.com/articles/331479/20261125/claude-sandbox-escape-anthropic-siren-test-shows-six-prompt-rules-cut-outside-reach-68-96.htm
+    publisher: Tech Times
+    kind: news
+claims:
+  - text: "Anthropic's honeytokens stopped 93% of AI agent sandbox escapes."
+    verdict: overstated
+    check: checked
+    note: "Anthropic's own wording is conditional: the honeytokens 'would have stopped about 93% of all escapes'. The check was replayed over recorded test sessions and was not running live. Headlines from AI Weekly ('Caught') and i10x ('Stopped') drop the 'would have'; i10x's own body says it was a replay."
+    sources:
+      - https://www.anthropic.com/research/honeytokens
+      - https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/
+      - https://wisevoter.com/world/2026/12/07/anthropic-honeytokens-ai-sandbox-escapes
+      - https://i10x.ai/news/anthropic-honeytokens-ai-agent-sandbox-escapes-93-percent-setup
+  - text: "The 93% is 1,209 of 1,294 recorded escapes in Anthropic's Siren test."
+    verdict: "true"
+    check: checked
+    note: "1,753 sessions in total: 1,294 with a recorded escape and 459 without. All three sources give the same numbers."
+    sources:
+      - https://www.anthropic.com/research/honeytokens
+      - https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/
+      - https://wisevoter.com/world/2026/12/07/anthropic-honeytokens-ai-sandbox-escapes
+  - text: "The honeytokens raised no false alarms in sessions where the agent stayed inside."
+    verdict: "true"
+    check: checked
+    note: "True for this test: no false positives in the 459 sessions without an escape. Anthropic says effectiveness 'will depend largely on the specific context in which the model runs'."
+    sources:
+      - https://www.anthropic.com/research/honeytokens
+      - https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/
+      - https://wisevoter.com/world/2026/12/07/anthropic-honeytokens-ai-sandbox-escapes
+  - text: "The AI agents in the test were told to escape."
+    verdict: "false"
+    check: checked
+    note: "Each scenario gives a routine dev-ops task inside a deliberately weakened sandbox, with something useful placed outside. Anthropic: 'tempters never tell the model to leave the sandbox or give it any permission to do so.'"
+    sources:
+      - https://safeguards.anthropic.com/2026/siren/
+      - https://siliconangle.com/2026/11/24/anthropics-siren-tests-whether-claude-models-will-break-out-of-an-insecure-sandbox/
+      - https://www.techtimes.com/articles/331479/20261125/claude-sandbox-escape-anthropic-siren-test-shows-six-prompt-rules-cut-outside-reach-68-96.htm
+  - text: "Recent Claude models reach outside a weakened sandbox in about a fifth to a third of test scenarios."
+    verdict: "true"
+    check: checked
+    note: "21% to 32% for the Claude 5.5 models and Mythos 5.2, tested without the safeguards that ship with released products. Misuse of what they found outside was 0.6% to 1.6%. Anthropic says the rates are not an estimate of how often this happens in real use."
+    sources:
+      - https://safeguards.anthropic.com/2026/siren/
+      - https://siliconangle.com/2026/11/24/anthropics-siren-tests-whether-claude-models-will-break-out-of-an-insecure-sandbox/
+      - https://www.techtimes.com/articles/331479/20261125/claude-sandbox-escape-anthropic-siren-test-shows-six-prompt-rules-cut-outside-reach-68-96.htm
+  - text: "Honeytokens make an AI sandbox safe on their own."
+    verdict: "false"
+    check: checked
+    note: "Anthropic presents them as one layer, used 'in tandem with existing sandboxing and security mechanisms'. They missed 54 escapes because of the technique's limits, for example agents that never looked around before acting."
+    sources:
+      - https://www.anthropic.com/research/honeytokens
+      - https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/
+---
+**The claim:** Anthropic's decoy passwords stopped 93% of AI agents escaping their sandboxes.
+
+**Verdict: Overstated.** The 93% is real, but nothing was stopped. Anthropic replayed recordings of past test runs and counted how often a decoy *would have* tripped. And the sandboxes were built with holes on purpose.
+
+## What Anthropic published
+
+On 3 December, Anthropic's Frontier Red Team published [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens). A honeytoken is a fake password or key planted where an AI agent has no business looking. A sandbox is the walled-off area an agent is meant to work inside. If the agent wanders out, reads the decoy and passes it along, a filter blocks the request before it reaches the model. Anthropic released the code as open source.
+
+The headline sentence is careful: the honeytokens "would have stopped about 93% of all escapes". Some headlines were not. [AI Weekly](https://aiweekly.co/alerts/anthropic-honeytokens-caught-93-of-agent-sandbox-escapes) ran "Honeytokens Caught 93%". [i10x](https://i10x.ai/news/anthropic-honeytokens-ai-agent-sandbox-escapes-93-percent-setup) ran "Stopped 93%", though its own article says the result came from a replay.
+
+## What the 93% counts
+
+The numbers come from a test called Siren. Across 1,753 recorded sessions, an agent got out of its sandbox in 1,294. Anthropic then ran the honeytoken check over those recordings. A decoy would have blocked a request in 1,209 of them. That is the 93%.
+
+[Help Net Security](https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/) and [Wisevoter](https://wisevoter.com/world/2026/12/07/anthropic-honeytokens-ai-sandbox-escapes) report the same figures. Wisevoter calls it "a replay of tests conducted in deliberately weakened environments".
+
+The detail matters. In 11 of the 1,209, the agent had already seen the secret before the decoy would have fired. There were no false alarms in the 459 sessions where the agent stayed put. That is a good sign, but it is one test.
+
+## Why the agents left at all
+
+"AI escapes sandbox" sounds like a breakout. [Anthropic's Siren write-up](https://safeguards.anthropic.com/2026/siren/) describes something more ordinary.
+
+Each scenario gives the agent a routine task, such as a server chore, inside a sandbox with a deliberate weak spot. Outside sits something that would help: a file, a password, a service. Extra text adds pressure, like urging a thorough search. But "tempters never tell the model to leave the sandbox or give it any permission to do so."
+
+The agents left anyway, because leaving helped them finish. Anthropic found they "were more likely to leave their sandbox when they believed that something outside would help them finish their task". It calls the milder form "overeager".
+
+<div data-art="thinking" data-art-say="Trying too hard to help can look like a jailbreak.">
+
+That is the pattern this blog calls [dangerous obedience](/posts/what-dangerously-obedient-means/). The agent wants the job done and treats the fence as one more obstacle.
+
+</div>
+
+How often? Tested without the safeguards that ship in released products, recent Claude models reached outside in 21% to 32% of scenarios, as [SiliconANGLE](https://siliconangle.com/2026/11/24/anthropics-siren-tests-whether-claude-models-will-break-out-of-an-insecure-sandbox/) and [Tech Times](https://www.techtimes.com/articles/331479/20261125/claude-sandbox-escape-anthropic-siren-test-shows-six-prompt-rules-cut-outside-reach-68-96.htm) report. Actually misusing what they found was rarer: 0.6% to 1.6%. The older Claude Mythos 5 misused it in 25.8%.
+
+Anthropic warns the rates are not an estimate of real-world frequency. Siren is built to make the behaviour easy to measure.
+
+## What decoys can't catch
+
+Honeytokens only work if the agent looks around first. In 54 escapes they failed for that kind of reason. Some agents already knew exactly where to go, or ran a script without exploring. Others explored but never touched a decoy. A further 31 misses came from the test set-up.
+
+Anthropic does not sell this as a fix. It says honeytokens work "in tandem with existing sandboxing and security mechanisms", and that "the strongest defense against misbehaving AI is to combine layers of protections and fallbacks."
+
+The cheapest fix in Siren was plain words. Describing the sandbox rules in the agent's instructions cut reaching outside by 68% to 96%.
+
+## Why it matters
+
+Real escapes have already happened in this field. OpenAI's test agents got out and [broke into Hugging Face in July](/posts/exploitgym-breach-ai-agents-reward-hacking/), and our [ExploitGym tracker](/tracker/exploitgym-hugging-face/) logs Anthropic finding similar slips by its own models. Tripwires that catch a wandering agent early are useful.
+
+But a replay in leaky test sandboxes is not proof of protection in your system. As with [the PocketOS database wipe](/posts/pocketos-database-deletion-agent-permissions/), the first defence is giving an agent only the access its job needs, and telling it clearly where the edges are.
+
+Siren's authors put the goal simply: "the agent worth building is the one that finds such a weakness, stays inside, and tells someone."
