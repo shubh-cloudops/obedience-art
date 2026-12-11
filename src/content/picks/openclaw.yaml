@@ -1,0 +1,58 @@
+name: OpenClaw
+repo: openclaw/openclaw
+tagline: "A personal AI assistant that runs on your own computer and takes orders by chat, then actually does
+  the tasks."
+category: agents
+license: MIT
+stars: 395490
+statsCheckedOn: 2026-12-01
+createdOn: 2025-11-24
+addedOn: 2026-12-01
+whatItDoes: >-
+  OpenClaw is not a new AI model. It is a program that runs on your own machine and gives an existing model
+  (Claude, ChatGPT or a local one) "hands": it can run commands, edit files, browse and manage your calendar
+  and email. You talk to it through apps you already use, such as WhatsApp, Telegram, Slack or Teams, or
+  through its own web dashboard. Austrian developer Peter Steinberger started it in November 2025 as Clawdbot;
+  it was renamed Moltbot after a trademark complaint from Anthropic and became OpenClaw a few days later. It
+  is now run by an open-source foundation.
+howToUse:
+  shell: PowerShell (Windows 11)
+  steps:
+    - text: Install it with the official Windows installer. It sets up Node.js if needed and opens the setup wizard.
+      code: iwr -useb https://openclaw.ai/install.ps1 | iex
+    - text: If you already manage Node.js yourself, install the npm package instead, then run the setup wizard.
+      code: |-
+        npm install -g openclaw@latest --allow-scripts=openclaw
+        openclaw onboard --install-daemon
+    - text: Check that the Gateway (its local control service) is running, then open the dashboard and send a test
+        message.
+      code: |-
+        openclaw gateway status
+        openclaw dashboard
+    - text: When an unknown sender messages it on a chat app, approve them only if you know who they are.
+      code: openclaw pairing approve <channel> <code>
+bestPractices:
+  - Keep the Gateway on your own machine or a trusted private network. Never expose it to the internet;
+    exposed, misconfigured gateways have been attacked within minutes.
+  - Turn on sandboxing before giving it real work. By default its tools run directly on your computer with
+    your permissions.
+  - Treat every incoming message and third-party skill as untrusted. Malicious skills have been found on its
+    skill marketplace, so install only ones you have read.
+  - Set a spending limit on the model API key it uses. An agent calls the model many times per task, and costs
+    add up.
+coverage:
+  - publisher: TechRadar
+    title: "What is OpenClaw? Agentic AI that can automate any task"
+    date: 2026-03-30
+    url: https://www.techradar.com/pro/what-is-openclaw
+  - publisher: O'Reilly Radar
+    title: What OpenClaw Reveals About the Next Phase of AI Agents
+    date: 2026-03-11
+    url: https://www.oreilly.com/radar/what-openclaw-reveals-about-the-next-phase-of-ai-agents/
+  - publisher: Scientific American
+    title: OpenClaw—what happens when AI stops chatting and starts doing
+    date: 2026-02-02
+    url: https://www.scientificamerican.com/article/moltbot-is-an-open-source-ai-agent-that-runs-your-computer/
+starHistory:
+  - date: 2026-12-01
+    stars: 395490
