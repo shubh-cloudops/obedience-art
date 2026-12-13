@@ -4,8 +4,8 @@ tagline: Run a 125-billion-parameter Qwen model on a gaming PC, offline, with a 
   Windows and Linux.
 category: run-models
 license: MIT
-stars: 61291
-statsCheckedOn: 2026-12-12
+stars: 62275
+statsCheckedOn: 2026-12-13
 createdOn: 2026-09-24
 addedOn: 2026-11-08
 whatItDoes: >-
@@ -113,3 +113,5 @@ starHistory:
     stars: 60536
   - date: 2026-12-12
     stars: 61291
+  - date: 2026-12-13
+    stars: 62275
