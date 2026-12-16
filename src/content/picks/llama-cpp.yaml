@@ -3,8 +3,8 @@ repo: ggml-org/llama.cpp
 tagline: The fast C/C++ engine that made it possible to run large language models on ordinary laptops and phones.
 category: run-models
 license: MIT
-stars: 139305
-statsCheckedOn: 2026-12-15
+stars: 139389
+statsCheckedOn: 2026-12-16
 createdOn: 2023-03-10
 addedOn: 2026-11-06
 whatItDoes: >-
@@ -114,3 +114,5 @@ starHistory:
     stars: 139247
   - date: 2026-12-15
     stars: 139305
+  - date: 2026-12-16
+    stars: 139389
