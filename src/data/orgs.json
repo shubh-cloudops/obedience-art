@@ -16,5 +16,6 @@
   "cursor":       { "name": "Cursor",             "simpleIcon": "cursor" },
   "railway":      { "name": "Railway",            "simpleIcon": "railway" },
   "california-ag": { "name": "California Attorney General" },
-  "lean-fro":     { "name": "Lean FRO" }
+  "lean-fro":     { "name": "Lean FRO" },
+  "ams":          { "name": "American Mathematical Society" }
 }
