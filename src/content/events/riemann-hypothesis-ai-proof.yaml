@@ -3,7 +3,7 @@ title: "The AI-assisted Riemann hypothesis proof: what happened next"
 summary: "On 20 November 2026 Anthropic mathematician Levent Alpöge posted a computer-checkable proof of the Riemann hypothesis, made working with Claude. This tracker follows the checks, the reactions, the rival human proof and any steps towards formal acceptance."
 status: ongoing
 startedOn: 2026-11-20
-lastChecked: 2026-11-27
+lastChecked: 2026-12-01
 relatedPosts:
   - riemann-hypothesis-claude-proof-lean-check
 
