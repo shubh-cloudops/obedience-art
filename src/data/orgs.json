@@ -16,5 +16,7 @@
   "cursor":       { "name": "Cursor",             "simpleIcon": "cursor" },
   "railway":      { "name": "Railway",            "simpleIcon": "railway" },
   "california-ag": { "name": "California Attorney General" },
-  "lean-fro":     { "name": "Lean FRO" }
+  "lean-fro":     { "name": "Lean FRO" },
+  "nsa":          { "name": "NSA" },
+  "cloudflare":   { "name": "Cloudflare",         "simpleIcon": "cloudflare" }
 }
