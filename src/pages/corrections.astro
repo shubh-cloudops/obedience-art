@@ -1,7 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
 // Add a row here (newest first) whenever a published post is corrected.
-const corrections: { date: string; post: string; href: string; change: string }[] = [];
+const corrections: { date: string; post: string; href: string; change: string }[] = [
+  {
+    date: '2026-12-18',
+    post: "Claim Check: did Anthropic's decoy passwords stop 93% of AI agent escapes?",
+    href: '/posts/anthropic-honeytokens-ai-agent-sandbox-escapes/',
+    change: "Removed Wisevoter as a source: its article now returns '410 Gone'. Every claim still rests on at least two other sources (Anthropic and Help Net Security), and no verdict changed. We also removed one quoted line from Wisevoter.",
+  },
+];
 ---
 <Base title="Corrections log" description="Every correction made to a published Obedience ART post, newest first.">
   <section class="mx-auto max-w-3xl px-4 py-16 sm:px-6">
