@@ -1,0 +1,172 @@
+---
+title: "Claim Check: did OpenAI's AI prove Beal's conjecture and win $1 million?"
+seoTitle: "Did OpenAI Prove Beal's Conjecture? The $1M Prize Check"
+ogTitle: "176,218 lines of checked code, a 45-page paper nobody has verified, and no $1M prize yet"
+description: "OpenAI says an unreleased model proved Beal's conjecture, a $1M AMS prize problem. An MIT expert checked the Lean proof; the paper and prize are unsettled."
+pubDate: 2026-12-18
+pillar: claim-check
+verdict: overstated
+coverOrgs: [openai, ams]
+cover: ../../assets/covers/openai-beal-conjecture-proof-prize.jpg
+coverAlt: "Logos of OpenAI and American Mathematical Society, the organisations in this story."
+coverLine: "Checked by computer. Not yet by mathematicians."
+tags: [claim-check, openai, mathematics, beal-conjecture, lean, proof-checking]
+factCheckedOn: 2026-12-18
+sources:
+  - title: "Beal's conjecture and primes of order three (December 14, 2026)"
+    url: https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf
+    publisher: OpenAI
+    kind: primary
+  - title: "openai/math: README"
+    url: https://github.com/openai/math
+    publisher: OpenAI
+    kind: primary
+  - title: "openai/math: release history"
+    url: https://github.com/openai/math/blob/main/history.md
+    publisher: OpenAI
+    kind: primary
+  - title: "Beal's conjecture and powerful progressions: scope of the Lean formalization"
+    url: https://github.com/openai/math/blob/main/lean/docs/385.md
+    publisher: OpenAI
+    kind: primary
+  - title: "Checking OpenAI's Lean proofs of Beal's conjecture and Fermat's Last Theorem"
+    url: https://math.mit.edu/~drew/beal/
+    publisher: Andrew Sutherland, MIT
+    kind: independent
+  - title: "Beal Prize"
+    url: https://ams.org/beal-prize
+    publisher: American Mathematical Society
+    kind: primary
+  - title: "Did OpenAI Solve Beal's Conjecture? The $1M Math Claim"
+    url: https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/
+    publisher: The Neuron
+    kind: news
+  - title: "OpenAI says unreleased AI model proved Beal's conjecture, a math problem open since 1993"
+    url: https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/
+    publisher: Crypto Briefing
+    kind: news
+  - title: "OpenAI posts claimed proof of Beal's conjecture to GitHub"
+    url: https://aiweekly.co/alerts/openai-posts-claimed-proof-of-beals-conjecture-to-github
+    publisher: AI Weekly
+    kind: news
+  - title: "OpenAI claims AI model has solved another major maths problem (AFP)"
+    url: https://www.trtworld.com/article/3d246d009c85
+    publisher: TRT World / AFP
+    kind: news
+  - title: "OpenAI Solves Beal's Conjecture, the $1 Million Math Prize Problem"
+    url: https://science.slashdot.org/story/26/12/16/018248/openai-solves-beals-conjecture-the-1-million-math-prize-problem
+    publisher: Slashdot
+    kind: news
+  - title: "OpenAI Releases Model-Generated Proof of Beal's Conjecture"
+    url: https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/
+    publisher: Unite.AI
+    kind: news
+claims:
+  - text: "OpenAI says an unreleased AI model proved Beal's conjecture."
+    verdict: "true"
+    check: checked
+    note: "The 45-page paper, dated 14 December 2026 and credited only to 'OpenAI', opens: 'We prove Beal's conjecture.' The README says the repository's manuscripts were 'produced by an unnamed internal OpenAI model'. Crypto Briefing, AI Weekly and Unite.AI report the same. Unite.AI and Crypto Briefing say the files went up on 15 December; the release history lists them under 14 December."
+    sources:
+      - https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf
+      - https://github.com/openai/math
+      - https://github.com/openai/math/blob/main/history.md
+      - https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/
+      - https://aiweekly.co/alerts/openai-posts-claimed-proof-of-beals-conjecture-to-github
+  - text: "An independent mathematician has checked the proof by computer."
+    verdict: partly-true
+    check: checked
+    note: "Andrew Sutherland of MIT reports that OpenAI's Lean proof (925 modules, 176,218 lines on top of Mathlib) passed every check he ran on 15 December, including several independent proof kernels, with only Lean's three standard axioms. The Neuron reports the same. But Sutherland adds that the checks do not settle whether the proof is what the papers claim, a point AFP (via TRT World) and AI Weekly also quote."
+    sources:
+      - https://math.mit.edu/~drew/beal/
+      - https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/
+      - https://www.trtworld.com/article/3d246d009c85
+      - https://aiweekly.co/alerts/openai-posts-claimed-proof-of-beals-conjecture-to-github
+  - text: "The 45-page paper's argument has been checked by computer."
+    verdict: "false"
+    check: checked
+    note: "OpenAI's own Lean notes say: 'The Lean proof of Beal's conjecture differs from the proof in the first paper.' Sutherland's page, Crypto Briefing and Unite.AI say the same."
+    sources:
+      - https://github.com/openai/math/blob/main/lean/docs/385.md
+      - https://math.mit.edu/~drew/beal/
+      - https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/
+      - https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/
+  - text: "The work also gives a new proof of Fermat's Last Theorem."
+    verdict: "true"
+    check: checked
+    note: "Fermat's Last Theorem is the equal-exponent case of Beal's conjecture. The paper's abstract claims a new proof; OpenAI's Lean notes derive it from the Beal result, and Sutherland reports that the Fermat challenge also passed every check."
+    sources:
+      - https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf
+      - https://github.com/openai/math/blob/main/lean/docs/385.md
+      - https://math.mit.edu/~drew/beal/
+  - text: "OpenAI has won the $1 million Beal Prize."
+    verdict: "false"
+    check: checked
+    note: "The AMS holds the $1,000,000 and awards it for a proof 'published in a refereed and respected mathematics publication', on the recommendation of its Beal Prize Committee. The papers are unreviewed GitHub preprints. The Neuron and Crypto Briefing also report a wait of at least two years after publication; the AMS prize page itself does not mention that wait, and we could not open the full AMS procedures."
+    sources:
+      - https://ams.org/beal-prize
+      - https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/
+      - https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/
+  - text: "Mathematicians have confirmed the result."
+    verdict: "false"
+    check: checked
+    note: "Crypto Briefing says no outside number theorist had confirmed the written proof. AI Weekly says no mathematician has publicly confirmed it. AFP, via TRT World, says independent researchers have not verified it."
+    sources:
+      - https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/
+      - https://aiweekly.co/alerts/openai-posts-claimed-proof-of-beals-conjecture-to-github
+      - https://www.trtworld.com/article/3d246d009c85
+  - text: "OpenAI presents the work as finished, polished research."
+    verdict: "false"
+    check: checked
+    note: "The README calls the manuscripts 'a form of raw research data, rather than polished academic papers' and warns 'some of the unformalized results could have issues'. AI Weekly and Unite.AI quote the same caveat."
+    sources:
+      - https://github.com/openai/math
+      - https://aiweekly.co/alerts/openai-posts-claimed-proof-of-beals-conjecture-to-github
+      - https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/
+---
+**The claim:** OpenAI's AI has solved Beal's conjecture, a number puzzle with a $1 million prize.
+
+**Verdict: Overstated.** Did OpenAI prove Beal's conjecture? A computer-checked proof exists, and an MIT mathematician found no fault in it. But it is not the argument in OpenAI's 45-page paper, no mathematician has confirmed that paper, and the prize money is nowhere near being paid.
+
+## What happened
+
+On 14 December, OpenAI added four maths papers to [its public GitHub repository](https://github.com/openai/math). The repository says an "unnamed internal OpenAI model" wrote them. The lead paper, [Beal's conjecture and primes of order three](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf), lists "OpenAI" as its author. Its first sentence: "We prove Beal's conjecture."
+
+The puzzle is easy to state. Take three whole numbers, raise each to a power of 3 or more, and suppose the first two add up to the third. Beal's conjecture says the three numbers must then share a prime factor. The paper dates it to the banker Andrew Beal in 1993. If all three powers are equal, you get Fermat's Last Theorem, so the paper also claims a new proof of that.
+
+Headlines moved fast. [Slashdot](https://science.slashdot.org/story/26/12/16/018248/openai-solves-beals-conjecture-the-1-million-math-prize-problem) ran "OpenAI Solves Beal's Conjecture, the $1 Million Math Prize Problem". [The Neuron](https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/) asked the question in its headline instead.
+
+## What the computer checked
+
+OpenAI also posted a proof written for Lean, a program that checks every step of a proof the way a compiler checks code. On 15 December Andrew Sutherland, a mathematician at MIT, [ran it through a long list of checks](https://math.mit.edu/~drew/beal/). The proof is 925 files and 176,218 lines long. It built with zero errors, used only Lean's three standard starting assumptions, and passed several separate checking programs. The Fermat's Last Theorem version passed too.
+
+That is strong. It is also narrower than it looks. Sutherland's own wording, as quoted by AFP: "Whether the proof is actually what the papers claim is a separate question, not settled by these checks."
+
+## The checked proof is not the paper
+
+<div data-art="surprised" data-art-say="Same answer, different working. Only one was marked.">
+
+OpenAI's [notes on the Lean proof](https://github.com/openai/math/blob/main/lean/docs/385.md) say it plainly: "The Lean proof of Beal's conjecture differs from the proof in the first paper."
+
+</div>
+
+So the 45-page argument that opens "We prove" has not been machine-checked. The Lean work also skips the main results of the other three papers, including one on the Erdős–Mollin–Walsh conjecture. We saw the same split earlier this month in [OpenAI's Poincaré claim](/posts/openai-poincare-conjecture-disproof-lean-check/): one checked proof, and a long paper beside it that nobody had read in full.
+
+## What mathematicians say
+
+Almost nothing yet. [Crypto Briefing](https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/) reports that no outside number theorist had confirmed the written proof. [AI Weekly](https://aiweekly.co/alerts/openai-posts-claimed-proof-of-beals-conjecture-to-github) says no mathematician has publicly confirmed it. AFP, as carried by [TRT World](https://www.trtworld.com/article/3d246d009c85), says the same.
+
+OpenAI does not claim polish either. Its README calls the papers "a form of raw research data, rather than polished academic papers", and warns that "some of the unformalized results could have issues".
+
+## Why there is no $1 million cheque
+
+The American Mathematical Society holds the money. [Its prize page](https://ams.org/beal-prize) says the $1,000,000 goes to a proof "published in a refereed and respected mathematics publication", on the recommendation of an AMS committee. A GitHub upload is not that. The Neuron and Crypto Briefing both add that the rules require a wait of at least two years after publication. The AMS page does not mention that wait, and we could not open the full rules, so treat the two-year figure as reported.
+
+There is a further open question. AI Weekly asks whether the AMS would accept a submission whose only named author is "OpenAI". Nobody has answered it.
+
+## Why "checked" still needs a person
+
+A proof checker is a very strict marker. It confirms every step follows, and that the last line matches the question as typed. Here the typed question looks right: Sutherland compared it with the version in Google DeepMind's Formal Conjectures collection and found the text matches, though by reading rather than by compiling.
+
+That leaves the human part. Someone has to read a 45-page paper and decide if its argument holds. This is the gap we keep returning to in [what "dangerously obedient" means](/posts/what-dangerously-obedient-means/): a system delivers exactly what the scorer measures, and the scorer measures less than the headline says.
+
+The [AI-assisted Riemann hypothesis claim](/posts/riemann-hypothesis-claude-proof-lean-check/) went further, because the groups that run Lean certified both statement and proof. Beal is one step behind that. If number theorists confirm it, it is a landmark. Until then, the honest headline is "a computer-checked proof of Beal's conjecture, with the paper and the prize still pending". We are following it in [our Beal conjecture tracker](/tracker/openai-beal-conjecture-proof/).

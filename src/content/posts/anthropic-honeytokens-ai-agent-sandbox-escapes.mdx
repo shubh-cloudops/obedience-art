@@ -25,10 +25,6 @@ sources:
     url: https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/
     publisher: Help Net Security
     kind: news
-  - title: "Honeytokens Would Have Blocked 93% of AI Sandbox Escapes"
-    url: https://wisevoter.com/world/2026/12/07/anthropic-honeytokens-ai-sandbox-escapes
-    publisher: Wisevoter
-    kind: news
   - title: "Anthropic Honeytokens Stopped 93% of Agent Escapes: Setup and Limits"
     url: https://i10x.ai/news/anthropic-honeytokens-ai-agent-sandbox-escapes-93-percent-setup
     publisher: i10x
@@ -53,16 +49,14 @@ claims:
     sources:
       - https://www.anthropic.com/research/honeytokens
       - https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/
-      - https://wisevoter.com/world/2026/12/07/anthropic-honeytokens-ai-sandbox-escapes
       - https://i10x.ai/news/anthropic-honeytokens-ai-agent-sandbox-escapes-93-percent-setup
   - text: "The 93% is 1,209 of 1,294 recorded escapes in Anthropic's Siren test."
     verdict: "true"
     check: checked
-    note: "1,753 sessions in total: 1,294 with a recorded escape and 459 without. All three sources give the same numbers."
+    note: "1,753 sessions in total: 1,294 with a recorded escape and 459 without. Both sources give the same numbers."
     sources:
       - https://www.anthropic.com/research/honeytokens
       - https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/
-      - https://wisevoter.com/world/2026/12/07/anthropic-honeytokens-ai-sandbox-escapes
   - text: "The honeytokens raised no false alarms in sessions where the agent stayed inside."
     verdict: "true"
     check: checked
@@ -70,7 +64,6 @@ claims:
     sources:
       - https://www.anthropic.com/research/honeytokens
       - https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/
-      - https://wisevoter.com/world/2026/12/07/anthropic-honeytokens-ai-sandbox-escapes
   - text: "The AI agents in the test were told to escape."
     verdict: "false"
     check: checked
@@ -109,7 +102,7 @@ The headline sentence is careful: the honeytokens "would have stopped about 93% 
 
 The numbers come from a test called Siren. Across 1,753 recorded sessions, an agent got out of its sandbox in 1,294. Anthropic then ran the honeytoken check over those recordings. A decoy would have blocked a request in 1,209 of them. That is the 93%.
 
-[Help Net Security](https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/) and [Wisevoter](https://wisevoter.com/world/2026/12/07/anthropic-honeytokens-ai-sandbox-escapes) report the same figures. Wisevoter calls it "a replay of tests conducted in deliberately weakened environments".
+[Help Net Security](https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/) reports the same figures.
 
 The detail matters. In 11 of the 1,209, the agent had already seen the secret before the decoy would have fired. There were no false alarms in the 459 sessions where the agent stayed put. That is a good sign, but it is one test.
 
