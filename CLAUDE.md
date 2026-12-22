@@ -66,7 +66,7 @@ Use these as rhythms. Never imitate a named writer's sentences or signature phra
 - Run `npm run build` before opening a PR; it must pass.
 
 ## SEO (every post)
-- `title` is the on-page H1: editorial and can be long.
+- `title` is the on-page H1: editorial and can be long. Never start it with the series name (no "Claim Check:"): the page already shows the series label above the headline (Shub, 2026-12-22).
 - `seoTitle`: the search-result title. Put the keywords first and keep it under 60 characters; the brand is added when the total stays within 65.
 - `ogTitle` (optional): the social share title, with concrete numbers that are **in the sources**.
 - `description`: 160 characters at most. Put the main entity and concept in it (for example ExploitGym, Hugging Face, specification gaming).
@@ -77,10 +77,11 @@ Use these as rhythms. Never imitate a named writer's sentences or signature phra
 
 ### Search ranking rules (Shub, 2026-11-10)
 1. **Publish steadily.** Two posts a week (the Tue/Fri routine) beats bursts. Never skip a run to batch posts later.
-2. **Target a question people actually search.** Prefer stories that answer "is [AI story] true?" or "what happened with [incident]?" (Claim Check and The Breakdown). Put that exact phrase, in plain words, at the start of `seoTitle` and in the first paragraph.
-3. **Link posts to each other.** Every new post links 2 or 3 older posts in the body where they genuinely help the reader, with descriptive link text (never "click here"). A tracker lists every post about its event in `relatedPosts`, and every such post links its tracker.
-4. **Earn links, never buy them.** Each post PR suggests 2 or 3 places where the topic is already being discussed (for example Reddit r/artificial, Hacker News, LinkedIn), with a one-line plain reason to share. Shub shares by hand, and only where the post answers a real question there.
-5. **Monthly check.** `.github/workflows/search-report.yml` posts Search Console numbers to the "Search reports" issue on the 1st of each month (`scripts/search-report.mjs`, service-account key in the `GSC_SERVICE_ACCOUNT_JSON` secret). Claude reads it and opens a fix PR: queries where a page sits at position 8–20 come first (answer the query more directly, add a missing sourced detail, or add internal links to it). Never invent claims to chase a query.
+2. **Mix the series (Shub, 2026-12-22).** Each week (the Tuesday and Friday posts together) includes at least one post from The Breakdown (`autopsy`), The Spec Gap or The Open Question. They still follow rule 3: a question-style `seoTitle` where one fits.
+3. **Target a question people actually search.** Prefer stories that answer "is [AI story] true?" or "what happened with [incident]?" (Claim Check and The Breakdown). Put that exact phrase, in plain words, at the start of `seoTitle` and in the first paragraph.
+4. **Link posts to each other.** Every new post links 2 or 3 older posts in the body where they genuinely help the reader, with descriptive link text (never "click here"). A tracker lists every post about its event in `relatedPosts`, and every such post links its tracker.
+5. **Earn links, never buy them.** Each post PR suggests 2 or 3 places where the topic is already being discussed (for example Reddit r/artificial, Hacker News, LinkedIn), with a one-line plain reason to share. Shub shares by hand, and only where the post answers a real question there.
+6. **Monthly check.** `.github/workflows/search-report.yml` posts Search Console numbers to the "Search reports" issue on the 1st of each month (`scripts/search-report.mjs`, service-account key in the `GSC_SERVICE_ACCOUNT_JSON` secret). Claude reads it and opens a fix PR: queries where a page sits at position 8–20 come first (answer the query more directly, add a missing sourced detail, or add internal links to it). Never invent claims to chase a query.
 - IndexNow: every deploy pings Bing with the pages that changed (`scripts/indexnow.mjs`, key file `public/8e5c7ff7c86e4b7e19e84aef5afd133f.txt`). Never delete or rename the key file.
 - **Never:** paid SEO tools, bought backlinks, keyword stuffing, or AI-written filler. Every sentence still follows the fact rules and the four editing rules.
 
