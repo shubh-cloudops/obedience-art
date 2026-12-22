@@ -20,5 +20,6 @@
   "dhs":          { "name": "US Homeland Security" },
   "microsoft":    { "name": "Microsoft" },
   "faa":          { "name": "FAA" },
-  "chase":        { "name": "JPMorgan Chase",     "simpleIcon": "chase" }
+  "chase":        { "name": "JPMorgan Chase",     "simpleIcon": "chase" },
+  "ams":          { "name": "American Mathematical Society" }
 }

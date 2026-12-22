@@ -1,0 +1,33 @@
+# Event tracker: what happened after OpenAI posted its claimed disproof of the smooth 4D Poincaré conjecture.
+title: "OpenAI's claimed Poincaré conjecture disproof: what happened next"
+summary: "On 4 December 2026 OpenAI posted six papers from an unreleased model claiming the smooth four-dimensional Poincaré conjecture is false, plus a computer-checkable proof of one part. This tracker follows the checks, mathematicians' verdicts and any corrections."
+status: ongoing
+startedOn: 2026-12-04
+lastChecked: 2026-12-11
+relatedPosts:
+  - openai-poincare-conjecture-disproof-lean-check
+
+entries:
+  - date: 2026-12-04
+    actor: OpenAI
+    type: disclosure
+    title: "OpenAI posts six papers and a Lean proof claiming the conjecture is false"
+    detail: "Six manuscripts credited only to 'OpenAI', and produced by an unnamed internal model, give two routes to an 'exotic' four-sphere. The 177-page lead paper opens: 'We disprove the smooth four-dimensional Poincaré conjecture.' The accompanying Lean proof, OpenAI's notes say, 'differs from the arguments in the accompanying papers' and covers only the existence of one exotic sphere."
+    confidence: confirmed
+    check: checked
+    sources:
+      - https://github.com/openai/math/blob/main/history.md
+      - https://github.com/openai/math/blob/main/lean/docs/381.md
+      - https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof
+
+  - date: 2026-12-05
+    actor: Is It Solved
+    type: investigation
+    title: "An outside tracker builds the Lean proof from source and it is accepted"
+    detail: "Is It Solved built OpenAI's Lean code at a pinned commit. Lean accepted the theorem that the conjecture fails in dimension four, using only the three standard axioms. The receipt marks the work as 'not reviewed by a person'."
+    confidence: confirmed
+    note: "CryptoSlate reported this as the proof having 'passed independent verification'. It is a software build, not peer review."
+    check: checked
+    sources:
+      - https://isitsolved.com/lean/receipts/d02985e9d68f
+      - https://cryptoslate.com/openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification/
