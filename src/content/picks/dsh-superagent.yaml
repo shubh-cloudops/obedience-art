@@ -4,8 +4,8 @@ tagline: DeepSeek's test version of a coding helper that watches a GitHub projec
   asks it for.
 category: coding
 license: MIT
-stars: 25651
-statsCheckedOn: 2026-12-21
+stars: 25664
+statsCheckedOn: 2026-12-22
 createdOn: 2026-10-31
 addedOn: 2026-11-08
 whatItDoes: >-
@@ -133,3 +133,5 @@ starHistory:
     stars: 25624
   - date: 2026-12-21
     stars: 25651
+  - date: 2026-12-22
+    stars: 25664
