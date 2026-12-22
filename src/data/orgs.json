@@ -18,5 +18,6 @@
   "california-ag": { "name": "California Attorney General" },
   "lean-fro":     { "name": "Lean FRO" },
   "arizona-ag":   { "name": "Arizona Attorney General" },
-  "federal-reserve": { "name": "Federal Reserve" }
+  "federal-reserve": { "name": "Federal Reserve" },
+  "ams":          { "name": "American Mathematical Society" }
 }

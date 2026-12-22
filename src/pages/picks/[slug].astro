@@ -11,8 +11,11 @@ const { pick, place } = Astro.props;
 const age = ageInDays(pick);
 const change = weeklyChange(pick);
 const d = pick.data;
+// Search-result title answers "what is X / how do I install X"; drop the owner/repo part if it gets too long.
+const longSeo = `${d.name} (${d.repo}): what it is and how to install it`;
+const seoTitle = longSeo.length <= 60 ? longSeo : `${d.name}: what it is and how to install it`;
 ---
-<Base title={`${d.name}: Open-Source AI Pick`} description={d.tagline}>
+<Base title={`${d.name}: Open-Source AI Pick`} seoTitle={seoTitle} description={d.tagline}>
   <article class="mx-auto max-w-3xl px-4 py-12 sm:px-6" data-pagefind-body>
     <a href="/picks/" class="font-mono text-sm text-muted hover:text-cyan" data-pagefind-ignore>← All Open-Source AI Picks</a>
     <div class="card mt-6 overflow-hidden">

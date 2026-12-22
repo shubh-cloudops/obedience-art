@@ -1,0 +1,49 @@
+# Monthly Google Search Console report for obedienceart.com, on the 1st at 09:00 IST (03:30 UTC).
+# Posts the numbers as a comment on the "Search reports" issue, so GitHub emails Shub and Claude can
+# read the history and open fix PRs. Read-only: it never changes the site or Search Console.
+name: Search report
+
+on:
+  schedule:
+    - cron: '30 3 1 * *'
+  workflow_dispatch:
+    inputs:
+      days:
+        description: 'Days to cover'
+        default: '28'
+
+permissions:
+  contents: read
+  issues: write # comment on the report issue
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch numbers from Search Console
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_SITE: ${{ vars.GSC_SITE }}
+        run: node scripts/search-report.mjs --days "${{ inputs.days || '28' }}"
+
+      - name: Show in the run summary
+        run: cat search-report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Post to the "Search reports" issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          num=$(gh issue list --label search-report --state open --json number --jq '.[0].number')
+          if [ -z "$num" ]; then
+            gh label create search-report --color 1D76DB --description "Monthly Google Search numbers" 2>/dev/null || true
+            num=$(gh issue create --title "Search reports" --label search-report \
+              --body "Monthly Google Search Console numbers for obedienceart.com. One comment per report." \
+              | grep -o '[0-9]*$')
+          fi
+          gh issue comment "$num" --body-file search-report.md
