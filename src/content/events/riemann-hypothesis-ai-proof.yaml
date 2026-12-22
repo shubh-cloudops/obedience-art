@@ -3,7 +3,7 @@ title: "The AI-assisted Riemann hypothesis proof: what happened next"
 summary: "On 20 November 2026 Anthropic mathematician Levent Alpöge posted a computer-checkable proof of the Riemann hypothesis, made working with Claude. This tracker follows the checks, the reactions, the rival human proof and any steps towards formal acceptance."
 status: ongoing
 startedOn: 2026-11-20
-lastChecked: 2026-12-15
+lastChecked: 2026-12-22
 relatedPosts:
   - riemann-hypothesis-claude-proof-lean-check
 
@@ -69,3 +69,16 @@ entries:
       - https://math.mit.edu/~drew/erh/
       - https://www.math.uwaterloo.ca/~mrubinst/openai_erh/
       - https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/
+
+  - date: 2026-12-17
+    actor: Science (AAAS)
+    type: ripple
+    title: "Science names AI's impact on maths its 2026 Breakthrough of the Year, led by the Riemann proof"
+    detail: "The journal Science chose AI's transformation of mathematics as its Breakthrough of the Year, pointing to the AI-assisted Riemann hypothesis proof posted by Levent Alpöge on 20 November. The citation also warns that many AI-generated proofs 'have not yet undergone rigorous independent verification', and editor Holden Thorp writes that such results mean little until people can turn the code into knowledge."
+    confidence: confirmed
+    note: "AAAS's news release is dated 17 December; CGTN and other outlets reported it on 18 December. The release itself says AI 'reportedly solved' the hypothesis and does not name Alpöge or Anthropic; CGTN, quoting Science, does."
+    check: checked
+    sources:
+      - https://www.eurekalert.org/news-releases/1155717
+      - https://news.cgtn.com/news/2026-12-18/Science-names-AI-driven-math-revolution-2026-Breakthrough-of-the-Year-1SY49Rk9nFu/p.html
+      - https://interestingengineering.com/ai-robotics/science-breakthrough-ai-mathematics-riemann-hypothesis
