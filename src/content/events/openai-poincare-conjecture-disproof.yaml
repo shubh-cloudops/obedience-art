@@ -3,7 +3,7 @@ title: "OpenAI's claimed Poincaré conjecture disproof: what happened next"
 summary: "On 4 December 2026 OpenAI posted six papers from an unreleased model claiming the smooth four-dimensional Poincaré conjecture is false, plus a computer-checkable proof of one part. This tracker follows the checks, mathematicians' verdicts and any corrections."
 status: ongoing
 startedOn: 2026-12-04
-lastChecked: 2026-12-15
+lastChecked: 2026-12-22
 relatedPosts:
   - openai-poincare-conjecture-disproof-lean-check
 
