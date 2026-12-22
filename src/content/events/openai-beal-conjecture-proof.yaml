@@ -1,0 +1,35 @@
+# Event tracker: what happened after OpenAI posted its claimed proof of Beal's conjecture.
+title: "OpenAI's claimed proof of Beal's conjecture: what happened next"
+summary: "On 14 December 2026 OpenAI posted four papers from an unreleased model claiming a proof of Beal's conjecture, a problem with a $1 million AMS prize, plus a computer-checkable proof that takes a different route. This tracker follows the checks, mathematicians' verdicts, the prize and any corrections."
+status: ongoing
+startedOn: 2026-12-14
+lastChecked: 2026-12-18
+relatedPosts:
+  - openai-beal-conjecture-proof-prize
+
+entries:
+  - date: 2026-12-14
+    actor: OpenAI
+    type: disclosure
+    title: "OpenAI posts four papers and a Lean proof claiming Beal's conjecture is true"
+    detail: "Four manuscripts credited only to 'OpenAI', produced by an unnamed internal model. The 45-page lead paper opens: 'We prove Beal's conjecture.' OpenAI's notes say the Lean proof 'differs from the proof in the first paper' and does not cover the main results of the other three papers."
+    confidence: confirmed
+    note: "OpenAI's release history lists the papers under 14 December; Crypto Briefing and Unite.AI say the files went up on 15 December."
+    check: checked
+    sources:
+      - https://github.com/openai/math/blob/main/history.md
+      - https://github.com/openai/math/blob/main/lean/docs/385.md
+      - https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/
+      - https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/
+
+  - date: 2026-12-15
+    actor: Andrew Sutherland (MIT)
+    type: investigation
+    title: "An MIT mathematician runs the Lean proof through independent checkers and it passes"
+    detail: "Sutherland reports that the Beal and Fermat's Last Theorem proofs (925 modules, 176,218 lines) built with zero errors, used only Lean's three standard axioms, and passed several independent proof kernels. He notes the checks do not settle whether the proof is what the papers claim."
+    confidence: confirmed
+    check: checked
+    sources:
+      - https://math.mit.edu/~drew/beal/
+      - https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/
+      - https://www.trtworld.com/article/3d246d009c85

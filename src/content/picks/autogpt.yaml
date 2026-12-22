@@ -3,8 +3,8 @@ repo: Significant-Gravitas/AutoGPT
 tagline: "The project that kicked off the AI-agent craze: give it a goal and it plans and runs the steps itself."
 category: agents
 license: Mixed (see LICENSE)
-stars: 188253
-statsCheckedOn: 2026-12-03
+stars: 188656
+statsCheckedOn: 2026-12-21
 createdOn: 2023-03-16
 addedOn: 2026-11-06
 whatItDoes: >-
@@ -92,3 +92,39 @@ starHistory:
     stars: 188246
   - date: 2026-12-03
     stars: 188253
+  - date: 2026-12-04
+    stars: 188274
+  - date: 2026-12-05
+    stars: 188285
+  - date: 2026-12-06
+    stars: 188306
+  - date: 2026-12-07
+    stars: 188330
+  - date: 2026-12-08
+    stars: 188361
+  - date: 2026-12-09
+    stars: 188384
+  - date: 2026-12-10
+    stars: 188424
+  - date: 2026-12-11
+    stars: 188449
+  - date: 2026-12-12
+    stars: 188473
+  - date: 2026-12-13
+    stars: 188493
+  - date: 2026-12-14
+    stars: 188514
+  - date: 2026-12-15
+    stars: 188530
+  - date: 2026-12-16
+    stars: 188537
+  - date: 2026-12-17
+    stars: 188555
+  - date: 2026-12-18
+    stars: 188594
+  - date: 2026-12-19
+    stars: 188608
+  - date: 2026-12-20
+    stars: 188628
+  - date: 2026-12-21
+    stars: 188656

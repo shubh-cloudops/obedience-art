@@ -18,5 +18,6 @@
   "california-ag": { "name": "California Attorney General" },
   "lean-fro":     { "name": "Lean FRO" },
   "nsa":          { "name": "NSA" },
-  "cloudflare":   { "name": "Cloudflare",         "simpleIcon": "cloudflare" }
+  "cloudflare":   { "name": "Cloudflare",         "simpleIcon": "cloudflare" },
+  "ams":          { "name": "American Mathematical Society" }
 }
