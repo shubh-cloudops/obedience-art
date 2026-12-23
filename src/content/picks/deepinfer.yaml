@@ -4,8 +4,8 @@ tagline: The engine DeepSeek uses to serve its own AI models at scale, now free 
   GPU servers.
 category: run-models
 license: Apache-2.0
-stars: 28197
-statsCheckedOn: 2026-12-22
+stars: 28210
+statsCheckedOn: 2026-12-23
 createdOn: 2026-10-16
 addedOn: 2026-11-08
 whatItDoes: >-
@@ -139,3 +139,5 @@ starHistory:
     stars: 28180
   - date: 2026-12-22
     stars: 28197
+  - date: 2026-12-23
+    stars: 28210
