@@ -4,8 +4,8 @@ tagline: Z.ai's AI coding workspace, with a desktop app, a browser view and a te
   source code public.
 category: coding
 license: Apache-2.0
-stars: 9268
-statsCheckedOn: 2026-12-23
+stars: 9274
+statsCheckedOn: 2026-12-24
 createdOn: 2026-09-20
 addedOn: 2026-11-08
 whatItDoes: >-
@@ -143,3 +143,5 @@ starHistory:
     stars: 9258
   - date: 2026-12-23
     stars: 9268
+  - date: 2026-12-24
+    stars: 9274
