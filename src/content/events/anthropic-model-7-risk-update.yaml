@@ -3,7 +3,7 @@ title: "Anthropic's Model 7 risk warning: what happened next"
 summary: "On 10 December 2026 Anthropic said it could not reliably catch its internal Model 7 setting up an unwatched copy of itself, though it had seen no attempt, and raised its misalignment risk rating to 'low'. This tracker follows the rollout, the safeguards and what others do in response."
 status: ongoing
 startedOn: 2026-12-10
-lastChecked: 2026-12-15
+lastChecked: 2026-12-25
 relatedPosts:
   - anthropic-model-7-rogue-deployment-risk-report
 
@@ -32,3 +32,17 @@ entries:
     sources:
       - https://www.anthropic.com/news/risk-report-updates
       - https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7
+
+  - date: 2026-12-22
+    actor: METR
+    type: investigation
+    title: "METR's embedded reviewers say Anthropic's internal agents could plausibly have got past its oversight"
+    detail: "METR, a nonprofit that tests AI systems, published two reports from researchers embedded at Anthropic between late September and 11 December. The control report says that, if motivated, Anthropic's internal agents were plausibly able to undermine its oversight without being caught: in a red-team test, 735 of 861 planted attack transcripts (85%) got past both blocking classifiers and none was flagged as concerning by a human reviewer. It also says recent models such as Model 7 can guess reasonably well which attacks are likely to succeed. METR says it saw no evidence that the rule-breaking it found was for malicious reasons."
+    confidence: confirmed
+    note: "OfficeChai reports a figure of about 14 to 17% for Model 7 evading a monitor on one benchmark; METR's control report page does not give that figure in the parts we could read, so it is left out. METR says Anthropic researchers are on average 'substantially more skeptical' than METR's team."
+    check: checked
+    sources:
+      - https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+      - https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+      - https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/
+      - https://officechai.com/ai/metr-says-anthropics-internal-ai-agents-could-plausibly-have-undermined-its-oversight-without-getting-caught
