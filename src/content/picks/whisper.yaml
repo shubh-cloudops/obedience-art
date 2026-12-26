@@ -3,8 +3,8 @@ repo: openai/whisper
 tagline: OpenAI's free speech-to-text model that transcribes and translates audio in dozens of languages, offline.
 category: speech
 license: MIT
-stars: 115535
-statsCheckedOn: 2026-12-25
+stars: 115659
+statsCheckedOn: 2026-12-26
 createdOn: 2022-09-16
 addedOn: 2026-11-06
 whatItDoes: >-
@@ -134,3 +134,5 @@ starHistory:
     stars: 115430
   - date: 2026-12-25
     stars: 115535
+  - date: 2026-12-26
+    stars: 115659
