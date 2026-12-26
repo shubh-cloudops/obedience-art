@@ -3,6 +3,4 @@ max_retries = 4
 retry_wait_time = 10
 timeout = 60
 accept = ["200..=299", "403", "429"]   # some publishers block bots with 403/429; a real 404 still fails
-# math.mit.edu/~drew (Andrew Sutherland's Lean check pages) keeps timing out from GitHub runners while loading fine elsewhere;
-# it is cited only after being read by hand, so a CI timeout there should not block every PR.
-exclude = ["^http://localhost", "giscus.app", "cloudflareinsights.com", "^https://math\\.mit\\.edu/~drew/"]
+exclude = ["^http://localhost", "giscus.app", "cloudflareinsights.com"]

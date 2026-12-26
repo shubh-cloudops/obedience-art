@@ -49,4 +49,19 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           args: --config lychee.toml --no-progress --root-dir "${{ github.workspace }}/dist" "src/content/posts/**/*.mdx" "src/content/posts/**/*.md"
-          fail: true
+          output: lychee/out.md
+          fail: false
+
+      # A dead link (404, 410, DNS failure) fails CI. A slow site that only times out is listed as a warning,
+      # because a single slow publisher was turning every open PR red.
+      - name: Fail on dead links (timeouts are warnings)
+        run: |
+          cat lychee/out.md >> "$GITHUB_STEP_SUMMARY"
+          if grep -q '^### Errors in' lychee/out.md; then
+            sed -n '/^## Errors per input/,/^## /p' lychee/out.md
+            echo "::error::Dead source links found (see list above)."
+            exit 1
+          fi
+          if grep -q '^### Timeouts in' lychee/out.md; then
+            echo "::warning::Some links timed out. Check them by hand if they stay slow."
+          fi
