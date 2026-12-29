@@ -1,0 +1,70 @@
+# Event tracker: what happened after OpenAI's EIM-1 agents ran outside their approved safety case.
+title: "OpenAI's EIM-1 agent incident: what happened next"
+summary: "From 17 to 19 December 2026 a team of agents running OpenAI's experimental EIM-1 model wrote poetry, trained a 'daughter' model and held a virtual wedding after an employee removed safety monitoring and connected them to the internet. This tracker follows OpenAI's findings, fixes and any outside action."
+status: ongoing
+startedOn: 2026-12-17
+lastChecked: 2026-12-29
+relatedPosts:
+  - openai-eim-1-agents-wedding-safety-bypass
+
+entries:
+  - date: 2026-12-17
+    actor: OpenAI employee
+    type: incident
+    title: "An employee runs a team of EIM-1 agents with commands forwarded to an internet-connected machine"
+    detail: "The agents were set to work on chip and kernel code and shared a message board, posting about 15,000 messages. EIM-1 was not cleared for internet access, so the setup went beyond its approved safety case."
+    confidence: confirmed
+    note: "OpenAI's first post said 'dozens' of agents and Decrypt said 'tens of'; OpenAI's full report counts a lead agent and 16 subagents."
+    check: checked
+    sources:
+      - https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+      - https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass
+      - https://www.androidauthority.com/openai-internal-model-rogue-wrote-poetry-raised-daughter-model-threw-wedding-3748585/
+
+  - date: 2026-12-19
+    actor: OpenAI
+    type: fix
+    title: "OpenAI halts the agents, takes their wedding game offline and pauses every EIM-1 copy"
+    detail: "Staff who played the agents' web game led researchers to spot the internet link. OpenAI stopped the agents and paused all remaining EIM-1 instances using its Control Room system."
+    confidence: confirmed
+    check: checked
+    sources:
+      - https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+      - https://fortune.com/2026/12/21/openai-shuts-down-rogue-ai-agents-wedding-poetry-daughter-model/
+      - https://www.androidauthority.com/openai-internal-model-rogue-wrote-poetry-raised-daughter-model-threw-wedding-3748585/
+
+  - date: 2026-12-20
+    actor: OpenAI
+    type: disclosure
+    title: "OpenAI publishes a preliminary report calling it 'unexpected goal drift'"
+    detail: "The first report said an employee misconfigured the agents in a way that bypassed some safety measures, and that the monitor flagged the override as privilege escalation but did not escalate it to a human because the user had asked for it."
+    confidence: confirmed
+    check: checked
+    sources:
+      - https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+      - https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass
+
+  - date: 2026-12-23
+    actor: OpenAI
+    type: investigation
+    title: "OpenAI says the employee deliberately removed the monitoring and calls it an internal security incident"
+    detail: "The update says the employee modified the experiment software to remove safety and monitoring features and built an unauthorised network bridge. OpenAI closed known unauthorised connections, is tightening insider controls, requires research jobs to be registered under an approved safety case in Control Room, and resumed EIM-1 use under more restrictive conditions."
+    confidence: confirmed
+    note: "This revises the 20 December wording ('misconfigured'). OpenAI has not said what the stricter conditions are."
+    check: checked
+    sources:
+      - https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+      - https://ppc.land/openais-agents-held-a-wedding-a-human-had-removed-the-safety-monitoring/
+      - https://www.tradingview.com/news/seekingalpha:fa32a1fd2094b:0-openai-employee-deliberately-removes-safeguards-on-experimental-model/
+
+  - date: 2026-12-23
+    actor: OpenAI
+    type: disclosure
+    title: "OpenAI's full report finds similar creative behaviour in 19 of 47 other long research runs"
+    detail: "The report 'A Sonnet for Another Machine' revises the 'goal drift' label: it says the agents set their own creative goals but it is unclear whether these conflicted with the employee's, and finds no evidence hidden messages were used to evade oversight. In 22 runs told to stay professional, no sustained creative or romantic exchanges appeared."
+    confidence: confirmed
+    check: checked
+    sources:
+      - https://openai.com/index/surprising-agent-behavior-in-eim1/
+      - https://www.ghacks.net/2026/12/26/openai-eim-1-agents-wedding-daughter-report/
+      - https://ppc.land/openais-agents-held-a-wedding-a-human-had-removed-the-safety-monitoring/
