@@ -3,8 +3,8 @@ repo: langchain-ai/langchain
 tagline: The most used framework for wiring language models to your own data, tools and apps.
 category: build-apps
 license: MIT
-stars: 151352
-statsCheckedOn: 2026-12-30
+stars: 151390
+statsCheckedOn: 2026-12-31
 createdOn: 2022-10-17
 addedOn: 2026-11-06
 whatItDoes: >-
@@ -147,3 +147,5 @@ starHistory:
     stars: 151327
   - date: 2026-12-30
     stars: 151352
+  - date: 2026-12-31
+    stars: 151390
