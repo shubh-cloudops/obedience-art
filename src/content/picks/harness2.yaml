@@ -4,8 +4,8 @@ tagline: Google Research's tool that lets an AI helper rewrite its own instructi
   better, without retraining.
 category: agents
 license: Apache-2.0
-stars: 34337
-statsCheckedOn: 2026-12-31
+stars: 34447
+statsCheckedOn: 2027-01-01
 createdOn: 2026-10-06
 addedOn: 2026-11-08
 whatItDoes: >-
@@ -163,3 +163,5 @@ starHistory:
     stars: 34041
   - date: 2026-12-31
     stars: 34337
+  - date: 2027-01-01
+    stars: 34447
