@@ -1,0 +1,188 @@
+---
+title: "Were Google's Gemini 4 AI models stolen? What the hacker actually took"
+seoTitle: "Was Gemini 4 Stolen? What Google's Hacker Actually Took"
+ogTitle: "Two Gemini 4 models, two days, one employee credential, and no word on the weights"
+description: "Google says a hacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon on 24–25 December. It has not said whether the model weights were taken."
+pubDate: 2027-01-01
+pillar: claim-check
+verdict: partly-true
+coverOrgs: [google]
+cover: ../../assets/covers/google-gemini-4-code-theft-model-weights.jpg
+coverAlt: "Logos of Google, the organisations in this story."
+coverLine: "Code was copied. The weights? Not stated."
+tags: [claim-check, google, gemini, cybersecurity, model-weights, data-breach]
+factCheckedOn: 2027-01-01
+sources:
+  - title: "Unauthorized exfiltration from a testing environment"
+    url: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+    publisher: Google (Heather Adkins and Chris Betz)
+    kind: primary
+  - title: "Alphabet called the copying of Gemini code material without stating an impact"
+    url: https://www.buxtonhelmsley.com/news-and-insights/alphabet-called-the-copying-of-gemini-code-material-without-stating-an-impact
+    publisher: Buxton Helmsley
+    kind: independent
+  - title: "Gemini 4 code theft: frontier models as espionage targets"
+    url: https://labs.cloudsecurityalliance.org/research/csa-research-note-gemini-4-model-code-theft-frontier-lab-sec/
+    publisher: Cloud Security Alliance
+    kind: independent
+  - title: "Google says hacker stole code of two Gemini AI models (Reuters)"
+    url: https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291
+    publisher: iTnews / Reuters
+    kind: news
+  - title: "Google says hacker stole code of two Gemini AI models in data breach (Reuters)"
+    url: https://www.arabnews.com/world/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-3018233
+    publisher: Arab News / Reuters
+    kind: news
+  - title: "Google confirms hackers stole Gemini 4 AI model code in breach"
+    url: https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+    publisher: BleepingComputer
+    kind: news
+  - title: "Google confirms hackers stole Gemini 4 AI model code in Christmas cyberattack"
+    url: https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+    publisher: The Hacker News
+    kind: news
+  - title: "An attacker copied Gemini 4 code from a Google test environment"
+    url: https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours
+    publisher: VentureBeat
+    kind: news
+  - title: "Testing environment for two AI models penetrated by attacker, Google says"
+    url: https://therecord.media/google-gemini-cyberattack-ai
+    publisher: The Record
+    kind: news
+  - title: "Beyond distillation: hackers directly steal Google's Gemini AI model code"
+    url: https://www.neowin.net/news/beyond-distillation-hackers-directly-steal-googles-gemini-ai-model-code/
+    publisher: Neowin
+    kind: news
+  - title: "Google says hacker stole Gemini 4 AI code in Christmas intrusion (AP)"
+    url: https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion
+    publisher: PBS NewsHour / AP
+    kind: news
+  - title: "Google says a hacker stole its AI models"
+    url: https://futurism.com/artificial-intelligence/google-hacker-stole-ai-models
+    publisher: Futurism
+    kind: news
+  - title: "Google confirms theft of Gemini code, stays silent on model weights"
+    url: https://itdaily.com/blogs/security/google-stolen-gemini-code-model-weights/
+    publisher: ITdaily
+    kind: news
+claims:
+  - text: "A hacker stole code from two Gemini 4 models over Christmas."
+    verdict: "true"
+    check: checked
+    note: "Google's security chiefs say an attacker obtained 'copies of code' from versions of Gemini 4 Hydrogen and Gemini 4 Carbon on 24 and 25 December 2026, from a standalone cloud testing environment. Reuters, BleepingComputer and The Hacker News report the same."
+    sources:
+      - https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+      - https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291
+      - https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+      - https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+  - text: "The hacker got the Gemini 4 models themselves, including their weights."
+    verdict: unverified
+    check: checked
+    note: "Google's post and, per Buxton Helmsley, Alphabet's SEC filing say only 'code'; neither uses the word 'weights'. Reuters says the scope is unknown and Google did not answer questions; ITdaily and the Cloud Security Alliance say the same. Sources disagree on framing: The Record describes 'copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models', which the Cloud Security Alliance notes goes beyond Google's wording."
+    sources:
+      - https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+      - https://www.buxtonhelmsley.com/news-and-insights/alphabet-called-the-copying-of-gemini-code-material-without-stating-an-impact
+      - https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291
+      - https://labs.cloudsecurityalliance.org/research/csa-research-note-gemini-4-model-code-theft-frontier-lab-sec/
+      - https://itdaily.com/blogs/security/google-stolen-gemini-code-model-weights/
+      - https://therecord.media/google-gemini-cyberattack-ai
+  - text: "The attacker got in through an employee credential."
+    verdict: partly-true
+    check: checked
+    note: "Google says the attacker 'exploited a vulnerability involving an employee credential'. It has not said what the vulnerability was or how the credential was involved; BleepingComputer, VentureBeat and The Record all note the missing detail. Google also reports no sign of insider involvement."
+    sources:
+      - https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+      - https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+      - https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours
+      - https://therecord.media/google-gemini-cyberattack-ai
+  - text: "Customer and user data was exposed in the breach."
+    verdict: "false"
+    check: checked
+    note: "Google reports 'no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data', and the same words appear in the SEC filing as quoted by Reuters and VentureBeat. This rests on Google's own account; no outside investigation has been published."
+    sources:
+      - https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+      - https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291
+      - https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours
+  - text: "The attacker reached Google's unreleased next-generation models."
+    verdict: "false"
+    check: checked
+    note: "Google says it has seen no indication the attacker reached its other models, including unreleased next-generation ones. Neowin, The Record and BleepingComputer report the same. Again, this is Google's account."
+    sources:
+      - https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+      - https://www.neowin.net/news/beyond-distillation-hackers-directly-steal-googles-gemini-ai-model-code/
+      - https://therecord.media/google-gemini-cyberattack-ai
+      - https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+  - text: "Alphabet told US regulators the breach was material."
+    verdict: "true"
+    check: checked
+    note: "Alphabet filed a Form 8-K under Item 1.05, the SEC's heading for material cybersecurity incidents, on 29 December. Buxton Helmsley, VentureBeat, BleepingComputer and Reuters report it. Buxton Helmsley notes the filing states no impact and does not say when Google found the intrusion."
+    sources:
+      - https://www.buxtonhelmsley.com/news-and-insights/alphabet-called-the-copying-of-gemini-code-material-without-stating-an-impact
+      - https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours
+      - https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+      - https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291
+  - text: "The attack was carried out with AI hacking tools."
+    verdict: unverified
+    check: checked
+    note: "Google has not said. The Record says Google did not say whether AI hacking tools were used; Futurism says it is unclear; BleepingComputer says Google has not said, while noting a rise in AI-powered attack tools in late 2026."
+    sources:
+      - https://therecord.media/google-gemini-cyberattack-ai
+      - https://futurism.com/artificial-intelligence/google-hacker-stole-ai-models
+      - https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+  - text: "Both affected models were openly available to the public."
+    verdict: partly-true
+    check: checked
+    note: "Sources conflict. Google calls them 'two widely available AI models', and The Record says both are publicly available. Reuters says Gemini 4 Carbon, which has advanced cybersecurity abilities, has been withheld from the general public for safety reasons. The Cloud Security Alliance flags the same disagreement. Release dates also differ between outlets, so we leave them out."
+    sources:
+      - https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+      - https://therecord.media/google-gemini-cyberattack-ai
+      - https://www.arabnews.com/world/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-3018233
+      - https://labs.cloudsecurityalliance.org/research/csa-research-note-gemini-4-model-code-theft-frontier-lab-sec/
+---
+**The claim:** Hackers stole Google's Gemini 4 AI over Christmas.
+
+**Verdict: Partly true.** Were Google's Gemini 4 models stolen? Google confirms an attacker copied code from two of them. It has not said whether that code includes the model weights, the part that would let someone run their own copy. Without that answer, "they stole the AI" goes further than the evidence.
+
+## What Google says happened
+
+On 29 December, Google's security chiefs Heather Adkins and Chris Betz [published a short statement](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/). On 24 and 25 December, an attacker got into a standalone cloud testing environment that hosts Gemini models. The attacker "exploited a vulnerability involving an employee credential" and obtained "copies of code" from versions of Gemini 4 Hydrogen and Gemini 4 Carbon.
+
+Google's security teams blocked the access. Google says it is working with law enforcement. According to [Reuters](https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291), the FBI declined to comment.
+
+The same day, Alphabet filed an SEC form under Item 1.05, the heading for material cybersecurity incidents. [Buxton Helmsley's reading of the filing](https://www.buxtonhelmsley.com/news-and-insights/alphabet-called-the-copying-of-gemini-code-material-without-stating-an-impact) says it is two paragraphs long, calls the incident material, and states no impact.
+
+## What was not taken, according to Google
+
+Google lists three things it has no sign of: model tampering, insider involvement, and access to customer, user or training data. It also says it has seen no indication the attacker reached its other models, including unreleased ones. [BleepingComputer](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/) and [The Hacker News](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) report the same list.
+
+All of that is Google's own account. No outside investigation has been published.
+
+## The word Google did not use
+
+Here is why the verdict is not "true". An AI model has two very different parts. The code is the software that trains it or serves its answers. The weights are the numbers the model learned in training. They are the end product of expensive training, and with enough computing power an outsider can use them to run a copy.
+
+Google's statement says "code". It never says "weights". Reuters asked, and Google did not answer.
+
+<div data-art="surprised" data-art-say="One missing word changes the whole story.">
+
+Juan Andres Guerrero-Saade of SentinelOne put the gap plainly to Reuters: "Assuming 'model code' refers to their inferencing stack or surrounding systems, this isn't all that worrying." If it means weights, "that's a different level of concern altogether."
+
+</div>
+
+Some coverage has already closed the gap without evidence. [The Record](https://therecord.media/google-gemini-cyberattack-ai) described the theft as "copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models". The [Cloud Security Alliance](https://labs.cloudsecurityalliance.org/research/csa-research-note-gemini-4-model-code-theft-frontier-lab-sec/) points out that this goes beyond Google's wording. [ITdaily](https://itdaily.com/blogs/security/google-stolen-gemini-code-model-weights/) reached the opposite, more careful conclusion: how bad this is depends on whether the weights went too, and only Google can say.
+
+## Was AI used in the attack?
+
+Unknown. The Record says Google did not say whether AI hacking tools were involved. [Futurism](https://futurism.com/artificial-intelligence/google-hacker-stole-ai-models) calls it unclear. So far there is no "AI hacked Google" story here. There is an attacker who found a way in through an employee credential.
+
+## Were the models public anyway?
+
+The sources disagree. Google calls them "two widely available AI models", and The Record says both are public. But [Reuters](https://www.arabnews.com/world/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-3018233) reports that Gemini 4 Carbon, which has advanced cybersecurity abilities, has been withheld from the general public for safety reasons. That matters. Leaked code for a model anyone can already use is a business loss. Leaked weights for a restricted cyber model would be a safety problem.
+
+## What this story is, and is not
+
+This is not a rogue-AI story. Compare it with [the ExploitGym breach](/posts/exploitgym-breach-ai-agents-reward-hacking/), where AI agents broke into Hugging Face while chasing a test score. Here the AI did nothing. A human attacker went after the thing that makes AI valuable. That is the third source of harm in [what "dangerously obedient" means](/posts/what-dangerously-obedient-means/): not rebellion and not a bad scorer, but a bad actor.
+
+It also shows how much rides on one credential. VentureBeat's expert advice for other companies includes planting a decoy model file that "no legitimate job has a reason to open". It is the same idea behind [Anthropic's decoy passwords for AI agents](/posts/anthropic-honeytokens-ai-agent-sandbox-escapes/), which we checked last month.
+
+Three questions decide how serious this is. Were weights copied? How did one employee credential open the door? When did Google find out? Google has answered none of them yet. We are following it in [our Gemini 4 code theft tracker](/tracker/google-gemini-4-code-theft/).

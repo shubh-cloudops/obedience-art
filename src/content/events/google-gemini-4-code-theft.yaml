@@ -1,0 +1,47 @@
+# Event tracker: what happened after an attacker copied code from two Google Gemini 4 models.
+title: "The Gemini 4 code theft: what happened next"
+summary: "On 24 and 25 December 2026 an attacker used a vulnerability involving a Google employee credential to copy code from Gemini 4 Hydrogen and Gemini 4 Carbon. This tracker follows Google's disclosures, whether model weights were taken, law enforcement, regulators and any copycat incidents."
+status: ongoing
+startedOn: 2026-12-24
+lastChecked: 2027-01-01
+relatedPosts:
+  - google-gemini-4-code-theft-model-weights
+
+entries:
+  - date: 2026-12-24
+    actor: Unknown attacker
+    type: incident
+    title: "An attacker gets into a Gemini testing environment and copies code from two Gemini 4 models"
+    detail: "Over 24 and 25 December, the attacker 'exploited a vulnerability involving an employee credential' to enter a standalone cloud testing environment hosting Gemini models, and obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google has not said what the vulnerability was, how much code was taken, or whether it includes model weights."
+    confidence: confirmed
+    check: checked
+    sources:
+      - https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+      - https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+      - https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+
+  - date: 2026-12-29
+    actor: Google
+    type: disclosure
+    title: "Google discloses the theft, says access is blocked and law enforcement is involved"
+    detail: "Heather Adkins and Chris Betz say security teams blocked the attacker's access and Google is working with law enforcement. Google reports no signs of model tampering, insider involvement, or access to customer, user or training data, and no sign the attacker reached other models, including unreleased ones. Reuters says the FBI declined to comment."
+    confidence: confirmed
+    note: "The Record describes the theft as 'copies of the ... AI models'; Google's own wording is 'copies of code'."
+    check: checked
+    sources:
+      - https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+      - https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours
+      - https://therecord.media/google-gemini-cyberattack-ai
+      - https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291
+
+  - date: 2026-12-29
+    actor: Alphabet
+    type: regulation
+    title: "Alphabet files an SEC report calling the incident material"
+    detail: "Alphabet filed a Form 8-K under Item 1.05 (material cybersecurity incidents). The report repeats Google's account but states no impact and does not say when Google discovered the intrusion or whether weights were copied."
+    confidence: confirmed
+    check: checked
+    sources:
+      - https://www.buxtonhelmsley.com/news-and-insights/alphabet-called-the-copying-of-gemini-code-material-without-stating-an-impact
+      - https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours
+      - https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
