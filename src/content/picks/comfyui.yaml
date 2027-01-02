@@ -3,8 +3,8 @@ repo: Comfy-Org/ComfyUI
 tagline: A node-based studio for making AI images and video on your own GPU, where you see and control every step.
 category: images
 license: GPL-3.0
-stars: 154181
-statsCheckedOn: 2027-01-01
+stars: 154357
+statsCheckedOn: 2027-01-02
 createdOn: 2023-01-17
 addedOn: 2026-11-06
 whatItDoes: >-
@@ -146,3 +146,5 @@ starHistory:
     stars: 154060
   - date: 2027-01-01
     stars: 154181
+  - date: 2027-01-02
+    stars: 154357
