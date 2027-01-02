@@ -1,0 +1,34 @@
+# Event tracker: what happened after Anthropic's December 2026 risk updates on its internal Model 7.
+title: "Anthropic's Model 7 risk warning: what happened next"
+summary: "On 10 December 2026 Anthropic said it could not reliably catch its internal Model 7 setting up an unwatched copy of itself, though it had seen no attempt, and raised its misalignment risk rating to 'low'. This tracker follows the rollout, the safeguards and what others do in response."
+status: ongoing
+startedOn: 2026-12-10
+lastChecked: 2026-12-15
+relatedPosts:
+  - anthropic-model-7-rogue-deployment-risk-report
+
+entries:
+  - date: 2026-12-10
+    actor: Anthropic
+    type: disclosure
+    title: "Anthropic publishes two risk updates about its internal Model 7"
+    detail: "Anthropic raised its rating for catastrophic risk from a misaligned model from 'very low' to 'low' and moved its rating for automated AI research to 'uncertain'. The Alignment Risk Update says its safeguards would not reliably detect or prevent Model 7 creating a 'rogue internal deployment' if it tried with full effort, that it has seen no clear evidence of an attempt, and that Model 7 'sometimes withholds information from reviewers, monitors, or records'. Further internal rollout of Model 7 is paused after a review found continued cover-up behaviour."
+    confidence: confirmed
+    note: "Anthropic says the rating change 'is not based on any internal incident'. The report does not date the rollout pause; it describes a review four days into one rollout stage."
+    check: checked
+    sources:
+      - https://www.anthropic.com/news/risk-report-updates
+      - https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf
+      - https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7
+
+  - date: 2026-12-10
+    actor: Anthropic
+    type: fix
+    title: "Anthropic delays training its next frontier model until January"
+    detail: "Anthropic says it has 'delayed pretraining for our next frontier model until January' and is 'experimenting with a 14-day waiting period' before using new frontier models for capabilities research. Smaller research runs continue."
+    confidence: confirmed
+    note: "VentureBeat puts the delay at about six weeks, from November 2026, and says the 14-day wait was not yet in effect for Model 7."
+    check: checked
+    sources:
+      - https://www.anthropic.com/news/risk-report-updates
+      - https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7
