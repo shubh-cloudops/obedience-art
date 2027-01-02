@@ -3,7 +3,7 @@ title: "OpenAI's claimed Poincaré conjecture disproof: what happened next"
 summary: "On 4 December 2026 OpenAI posted six papers from an unreleased model claiming the smooth four-dimensional Poincaré conjecture is false, plus a computer-checkable proof of one part. This tracker follows the checks, mathematicians' verdicts and any corrections."
 status: ongoing
 startedOn: 2026-12-04
-lastChecked: 2026-12-11
+lastChecked: 2026-12-15
 relatedPosts:
   - openai-poincare-conjecture-disproof-lean-check
 
@@ -31,3 +31,27 @@ entries:
     sources:
       - https://isitsolved.com/lean/receipts/d02985e9d68f
       - https://cryptoslate.com/openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification/
+
+  - date: 2026-12-07
+    actor: Levent Alpöge (Anthropic)
+    type: ripple
+    title: "An Anthropic mathematician's separate Lean construction of an exotic four-sphere is posted"
+    detail: "Topologist Ciprian Manolescu posted a second, independent Lean proof that the smooth four-dimensional Poincaré conjecture fails. Its README credits the Lean code to Levent Alpöge at Anthropic. Andrew Sutherland at MIT notes that it and OpenAI's proof 'share no code'."
+    confidence: confirmed
+    note: "Scientific American says Alpöge sent his code to Berkeley topologist Ian Agol on the Friday of OpenAI's announcement, and that an early rumour of the result was 'a garbled version' of Alpöge's own disproof. Sutherland's page dates the posted version to 7 December."
+    check: checked
+    sources:
+      - https://math.mit.edu/~drew/exotic4sphere/
+      - https://www.yahoo.com/news/science/articles/last-big-topology-solved-ai-110000886.html
+
+  - date: 2026-12-08
+    actor: Andrew Sutherland (MIT)
+    type: investigation
+    title: "MIT checks find both Lean proofs sound, but the six papers are still unchecked"
+    detail: "Sutherland ran OpenAI's and Alpöge's Lean proofs through a sandboxed build, an axiom check, kernel replays and Lean's comparator tool; both passed. Scientific American reports that the single exotic sphere 'passed muster', while the infinite family claimed in OpenAI's papers 'has not been fully checked'."
+    confidence: confirmed
+    note: "The checks cover the Lean statements only, not the 177-page lead paper's Khovanov-based argument. Sutherland had to add a rule to one checker (lean4lean) to get past duplicated auto-generated theorems in 47 of OpenAI's modules."
+    check: checked
+    sources:
+      - https://math.mit.edu/~drew/exotic4sphere/
+      - https://www.yahoo.com/news/science/articles/last-big-topology-solved-ai-110000886.html

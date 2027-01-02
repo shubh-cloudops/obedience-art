@@ -3,7 +3,7 @@ title: "The AI-assisted Riemann hypothesis proof: what happened next"
 summary: "On 20 November 2026 Anthropic mathematician Levent Alpöge posted a computer-checkable proof of the Riemann hypothesis, made working with Claude. This tracker follows the checks, the reactions, the rival human proof and any steps towards formal acceptance."
 status: ongoing
 startedOn: 2026-11-20
-lastChecked: 2026-11-27
+lastChecked: 2026-12-15
 relatedPosts:
   - riemann-hypothesis-claude-proof-lean-check
 
@@ -56,3 +56,16 @@ entries:
     sources:
       - https://math.mit.edu/~drew/shortgrh/
       - https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/
+
+  - date: 2026-12-12
+    actor: OpenAI
+    type: ripple
+    title: "OpenAI posts its own proposed proof of the extended Riemann hypothesis, and Lean accepts it"
+    detail: "OpenAI released 12 maths manuscripts, including a proposed proof of the extended Riemann hypothesis for Dedekind zeta functions, a wider version of which the Riemann hypothesis is one case. The manuscript is dated 11 December and runs 145 pages. By 12 December, Andrew Sutherland at MIT and Michael Rubinstein at the University of Waterloo had each run the accompanying Lean proof, about 200,000 lines on top of Mathlib, through Lean's checkers; both report every check passed, using only Lean's three standard axioms."
+    confidence: confirmed
+    note: "Both checkers stress that the runs only show the Lean statements follow from Lean's axioms. Sutherland calls whether those statements match the papers' claims 'a separate question, not settled by these checks'. The Decoder reports that mathematician Abhishek Saha described the proof as reading like 'a psychedelic dream conjured up by a superhuman AI'; no human review of the argument has been reported."
+    check: checked
+    sources:
+      - https://math.mit.edu/~drew/erh/
+      - https://www.math.uwaterloo.ca/~mrubinst/openai_erh/
+      - https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/
