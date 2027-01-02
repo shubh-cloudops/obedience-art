@@ -1,0 +1,48 @@
+# Event tracker: what happened after four states sued AI developers over "High-Risk AI".
+title: "The four-state 'High-Risk AI' lawsuit: what happened next"
+summary: "On 16 December 2026 Rhode Island, Kentucky, New Mexico and New Hampshire sued nine AI developers, asking a federal court to pause High-Risk AI until an independent monitor finds it safe. This tracker follows the filings, the companies' answers, any ruling and what others do because of it."
+status: ongoing
+startedOn: 2026-12-16
+lastChecked: 2026-12-22
+relatedPosts:
+  - four-states-lawsuit-high-risk-ai-pause
+
+entries:
+  - date: 2026-12-16
+    actor: Rhode Island, Kentucky, New Mexico and New Hampshire
+    type: regulation
+    title: "Four states sue nine AI developers and ask for a preliminary injunction"
+    detail: "The four attorneys general sued OpenAI, Meta, Anthropic, Google, SpaceX, DeepSeek, Alibaba, Moonshot and Z.ai in the US District Court for Rhode Island (case 1:26-cv-00944). The same day they filed a motion for a preliminary injunction and 133 exhibits. The complaint seeks no financial penalties and asks the court to halt High-Risk AI until an independent monitor verifies it is reasonably safe. Responses to the motion are due on 30 December."
+    confidence: confirmed
+    note: "The AP and Tech Policy Press also report a demand that 10% of computing power go to safety research; it is not among the eight requests in paragraph 13 of the complaint, and we could not open the motion."
+    check: checked
+    sources:
+      - https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0_1.pdf
+      - https://dockets.justia.com/docket/rhode-island/ridce/1:2026cv00944/63685
+      - https://www.wcax.com/2026/12/16/four-states-sue-ai-companies-seeking-more-safety-measures-before-high-risk-ai-is-released/?outputType=amp
+      - https://opb.org/article/2026/12/16/states-sue-openai-meta-anthropic-and-chinese-ai-firms-over-safety
+
+  - date: 2026-12-16
+    actor: Anthropic and OpenAI
+    type: disclosure
+    title: "Anthropic and OpenAI respond in public; Meta, Google and SpaceX stay silent"
+    detail: "Anthropic said safety is central to how it builds AI and that strong government oversight should be required by law. OpenAI said it supports federal regulation and will keep working with state and federal leaders. Meta, Google and SpaceX did not respond to the AP."
+    confidence: confirmed
+    note: "By 19 December NPR also reports that Anthropic 'disagrees' with the lawsuit's claims."
+    check: checked
+    sources:
+      - https://www.wcax.com/2026/12/16/four-states-sue-ai-companies-seeking-more-safety-measures-before-high-risk-ai-is-released/?outputType=amp
+      - https://www.opb.org/article/2026/12/19/former-employees-allege-ai-labs-set-safety-aside-to-win/
+
+  - date: 2026-12-17
+    actor: Former OpenAI and Anthropic staff
+    type: disclosure
+    title: "Former OpenAI and Anthropic staff's sworn accounts are made public with the suit"
+    detail: "Former OpenAI researcher Mikita Balesni says a pause on risky cyber tests was never enforced before the 7 July run that led to the Hugging Face breach, and that this was cut from OpenAI's public report. Tomek Korbak says safety staff were asked to justify launch decisions already made. Former Anthropic researcher Mrinank Sharma says Anthropic relaxed a security standard about eight days before a 2026 model release."
+    confidence: reported
+    note: "One side's sworn allegations, not tested in court. OpenAI did not answer Fortune's or NPR's questions about the statements and says Balesni and Korbak shared confidential information, which they deny. Fortune first reported the statements on 17 December; NPR on 19 December."
+    check: checked
+    sources:
+      - https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/
+      - https://www.opb.org/article/2026/12/19/former-employees-allege-ai-labs-set-safety-aside-to-win/
+      - https://stockanalysis.com/news/former-staff-openai-anthropic-safety-filings
