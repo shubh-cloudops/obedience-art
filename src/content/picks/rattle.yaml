@@ -1,0 +1,59 @@
+name: Rattle
+repo: anthropics/rattle
+tagline: Anthropic's test language where code comes with a computer-checked proof that it does what it promises.
+category: coding
+license: Apache-2.0
+stars: 29883
+statsCheckedOn: 2026-12-22
+createdOn: 2026-12-17
+addedOn: 2026-12-22
+whatItDoes: >-
+  Rattle is a programming language from Anthropic that looks like Rust. Each function can state what it needs
+  and what it promises, and the compiler will not finish a build until those promises are proved by a built-in
+  proof checker called AnTT. The proofs reach all the way down to the bytes the program runs as on an x86
+  processor under Linux. Anthropic says it built Rattle because it expects AI models to write most code, and
+  wants a way to check that code. It is a research preview: Anthropic says it is not security audited, not
+  maintained and not accepting contributions, and should not be used in production. Programmers quoted by The
+  Register were sceptical, and Anthropic's own threat model lists known gaps.
+howToUse:
+  shell: Ubuntu terminal in WSL 2 (Windows 11)
+  steps:
+    - text: >-
+        Rattle only builds programs for x86-64 Linux, so on Windows 11 use WSL 2. Open PowerShell as
+        administrator once to install it, then restart and open the Ubuntu app.
+      code: wsl --install
+    - text: >-
+        In the Ubuntu terminal, install rustup (the README lists it as a requirement, with Bash 4.4+ and GNU
+        coreutils 8.31+), then download the project.
+      code: |-
+        curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+        git clone https://github.com/anthropics/rattle.git
+        cd rattle/rattle
+    - text: >-
+        Build the compiler with the README's own commands. Anthropic says this takes four to six hours on 12
+        cores with 32 GiB of memory and can stay silent for an hour. The result is build/rattle.
+      code: |-
+        (cd ../antt && rustup target add x86_64-unknown-linux-musl)
+        ./bootstrap.sh
+    - text: Then read the guide in rattle/docs/GUIDE.md before writing your first program.
+bestPractices:
+  - Treat it as a learning project only. Anthropic warns it has known holes and must not be used to check
+    untrusted or hostile code.
+  - Never share AnTT's or Bazel's build cache with people or jobs you do not trust. The README says a check does
+    not defend against forged caches.
+  - A build made with proofs switched off carries no guarantee. Do not ship anything built with the unproved
+    option.
+  - The build needs a strong PC. On a cloud VM, 12 cores and 32 GiB for six hours is a paid machine, so price it
+    first and delete it when you finish.
+coverage:
+  - publisher: The New Stack
+    title: Anthropic built a programming language to verify AI-generated code — but there's a catch
+    date: 2026-12-19
+    url: https://thenewstack.io/anthropic-rattle-verified-language/
+  - publisher: The Register
+    title: Anthropic's AI-first language rattles suspicious programmers
+    date: 2026-12-21
+    url: https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058
+starHistory:
+  - date: 2026-12-22
+    stars: 29883
